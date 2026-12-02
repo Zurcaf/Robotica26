@@ -1,0 +1,192 @@
+{
+ "ensaio": "B2",
+ "nome": "B2_acaso",
+ "robo": "poses (12 ao acaso)",
+ "passos": [
+  {
+   "t": 1796217618.3549554,
+   "passo": "PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796217623.358836,
+   "passo": "posição 1/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217627.3618271,
+   "passo": "posição 1/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217637.364078,
+   "passo": "posição 2/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217641.3651054,
+   "passo": "posição 2/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217651.3672545,
+   "passo": "posição 3/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217655.36967,
+   "passo": "posição 3/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217665.3719265,
+   "passo": "posição 4/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217669.3738043,
+   "passo": "posição 4/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217679.3761468,
+   "passo": "posição 5/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217683.3790326,
+   "passo": "posição 5/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217693.3813024,
+   "passo": "posição 6/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217697.3834977,
+   "passo": "posição 6/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217707.385786,
+   "passo": "posição 7/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217711.3879802,
+   "passo": "posição 7/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217721.390788,
+   "passo": "posição 8/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217725.3921056,
+   "passo": "posição 8/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217735.3936133,
+   "passo": "posição 9/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217739.39729,
+   "passo": "posição 9/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217749.3994548,
+   "passo": "posição 10/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217753.4016304,
+   "passo": "posição 10/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217763.403903,
+   "passo": "posição 11/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217767.4067612,
+   "passo": "posição 11/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217777.4260056,
+   "passo": "posição 12/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217781.459474,
+   "passo": "posição 12/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217791.4617932,
+   "passo": "posição 13/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217795.4646838,
+   "passo": "posição 13/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217805.4668956,
+   "passo": "posição 14/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217809.4697962,
+   "passo": "posição 14/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217819.4725335,
+   "passo": "posição 15/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217823.4748383,
+   "passo": "posição 15/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217833.4777255,
+   "passo": "posição 16/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217837.479764,
+   "passo": "posição 16/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217847.4828112,
+   "passo": "posição 17/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217851.485175,
+   "passo": "posição 17/18 — PARADO",
+   "dur": 10
+  },
+  {
+   "t": 1796217861.4871852,
+   "passo": "posição 18/18: mudar para uma orientação NOVA",
+   "dur": 4
+  },
+  {
+   "t": 1796217865.4888358,
+   "passo": "posição 18/18 — PARADO",
+   "dur": 10
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "ensaio": "B",
+ "nome": "B_seis_posicoes",
+ "robo": "poses (faces)",
+ "passos": [
+  {
+   "t": 1796217060.430807,
+   "passo": "PARADO, sensor para cima",
+   "dur": 5
+  },
+  {
+   "t": 1796217065.4400866,
+   "passo": "virar: sensor para BAIXO (caixa ao contrário)",
+   "dur": 5
+  },
+  {
+   "t": 1796217070.442683,
+   "passo": "sensor para BAIXO (caixa ao contrário) — PARADO",
+   "dur": 20
+  },
+  {
+   "t": 1796217090.4457102,
+   "passo": "virar: de lado: face da FRENTE para baixo",
+   "dur": 5
+  },
+  {
+   "t": 1796217095.447798,
+   "passo": "de lado: face da FRENTE para baixo — PARADO",
+   "dur": 20
+  },
+  {
+   "t": 1796217115.451267,
+   "passo": "virar: de lado: face de TRÁS para baixo",
+   "dur": 5
+  },
+  {
+   "t": 1796217120.4565465,
+   "passo": "de lado: face de TRÁS para baixo — PARADO",
+   "dur": 20
+  },
+  {
+   "t": 1796217140.4594796,
+   "passo": "virar: de lado: lado ESQUERDO para baixo",
+   "dur": 5
+  },
+  {
+   "t": 1796217145.4618733,
+   "passo": "de lado: lado ESQUERDO para baixo — PARADO",
+   "dur": 20
+  },
+  {
+   "t": 1796217165.464206,
+   "passo": "virar: de lado: lado DIREITO para baixo",
+   "dur": 5
+  },
+  {
+   "t": 1796217170.467512,
+   "passo": "de lado: lado DIREITO para baixo — PARADO",
+   "dur": 20
+  },
+  {
+   "t": 1796217190.4700246,
+   "passo": "virar: normal, sensor para CIMA",
+   "dur": 5
+  },
+  {
+   "t": 1796217195.4726434,
+   "passo": "normal, sensor para CIMA — PARADO",
+   "dur": 20
+  }
+ ]
+}

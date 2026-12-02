@@ -14,12 +14,13 @@ Legenda: ✅ feito · 🟡 em parte · ❌ por fazer
 | 2 Calibração | 🟡 robô sim, mesa não | ✅ | 🟡 só com o robô | ❌ |
 | 3 Inclinómetro | 🟡 robô sim, mão não | ✅ | ✅ com o robô | ❌ |
 | 4 Giroscópio | 🟡 robô sim, mão não | ✅ | ✅ com o robô | ❌ |
-| 5 Fusão (CI) | ✅ robô | ❌ | ❌ | ❌ (métodos escritos) |
-| 6 Gestos | 🟡 robô sim, mão não | ❌ | ❌ | ❌ (métodos escritos) |
+| 5 Fusão (CI) | ✅ robô | ✅ `t5_fusao.py` | ✅ (02/12) | 🟡 métodos escritos, resultados por passar |
+| 6 Gestos | ✅ robô e mão | ✅ `t6_gestos.py` | ✅ (02/12) | 🟡 métodos escritos, resultados por passar |
 | Vídeos | 🟡 robô sim, mão não | — | — | ❌ |
 
 **O que mais falta:** os ensaios à mão (A a F), o código das Tarefas 5 e 6, e
-o relatório.
+o relatório. *Atualização 02/12:* o A está feito (10 min); os outros ensaios à
+mão gravam-se com `src/sessao_mao.py` (secção "Sessão à mão (02/12)").
 
 ## Material e preparação ✅
 
@@ -59,6 +60,74 @@ o relatório.
 As gravações da 1.ª volta (antes das 11:36) têm o solavanco dentro dos troços
 parados; a análise corta-o. Configuração do robô em
 `data/robot_info_2026-11-20.txt`.
+
+## Sessão à mão (02/12) — gravada
+
+Mesmo kit de 20/11 (o mesmo sensor: a calibração do robô vale para estes
+dados). Portátil Windows (`Robotica26_main`, `.venv` com Python 3.11); o
+Arduino estava com outro sketch e voltou a levar o `imu_bruto`
+(`arduino-cli`, COM4).
+
+| Ensaio | Estado | Resultado |
+|---|---|---|
+| teste 10 s | ✅ | 200 Hz, 0 falhas, \|a\| 1,003 g, ICM-20600 (0x11) |
+| **A parado** | ✅ **10 min** (não 25) | 200 Hz, 0 falhas, 100 % parado; desvio do giroscópio (−0,18; −0,55; −0,32) °/s, ruído 0,046 °/s (0,0033 °/s/√Hz), instabilidade ~0,002 °/s (Allan até 200 s); acelerómetro \|a\| 1,0035 g, ruído ~1,1 mg. Temperatura quase constante (25,6 → 25,4 °C): o kit já estava quente, a figura da temperatura fica fraca |
+| **A parado, a frio** `143924` | ✅ 20 min (aviso) | 0 falhas; temperatura **24,1 → 26,1 °C** (curva de aquecimento a sério). Toques na mesa nos primeiros 6,4 min; para Allan usar **385–1058 s** (~11 min sem toques); para desvio × temperatura usar tudo |
+| **B seis posições** `131058` (principal), `131357` (reserva) | ✅ | 6 faces; desvio (−13; 6; 10) mg, escalas 0,993/0,995/0,993. Com o sensor para baixo a caixa assenta no sensor e balouça ~0,5 °/s: para calibrar o acelerómetro aceitamos até 1 °/s / 0,01 g (`t2_calibracao.py --mao`) |
+| **B2 ao acaso** `132016` | ✅ | 18 posições, espalhamento 0,27; elipsoide: desvio (−19; 2; 9) mg, escalas 1,001/1,001/0,995, resíduo 0,1 mg. Escala do B ~0,7 % abaixo (faces não alinhadas à mão): ponto para a comparação |
+| **D inclinações** `150147` | ✅ 1 de 3 | paragens a 0/15/30/44/58/72/86°; as duas séries ("rolamento" e "arfagem") ficaram no **mesmo eixo** do sensor (a caixa rodou na mesa entre elas) |
+| **D2 abanar** `150528` | ✅ | 30° e 60° com abanões (a gravação de 15:04 foi descartada: fora de tempo) |
+| **E mexer e parar** `150639` | ✅ 1 de 3 | volta à marca (0,4°/2,3° → 0,2°/2,5°), 116 s parado no fim |
+| **F1 acenar** `151026` (`_4`) | ✅ 1 de 5 | rotação máx 61° (±30° ✔), pico 143 °/s |
+| **F2 soco** `151258` (`_2`) | ✅ 1 de 5 | `src/ver_soco.py` (ZUPT nas paragens): **24,7 cm** para 30 cm reais, volta a 12,6 cm; sem ZUPT 7,45 m |
+| C | — | não gravado (opcional: o robô deu a escala do giroscópio) |
+
+**Análise com os dados da mão (02/12)** — resultados em `resultados/mao/`
+(calibração, figuras Allan/módulo/temperatura) e `resultados/real/t3_t4_2026-12-02_*.png`:
+
+```
+t2_calibracao.py --mao --seis B_131058 --acaso B2_132016 --parado A_143924 --allan 385 1058 --saida resultados/mao
+t3_t4_orientacao.py <D|D2|E> --cal resultados/mao/calibracao.json --mao
+```
+
+| | Seis posições (B) | Elipsoide (B2) | Robô (20/11) |
+|---|---|---|---|
+| Desvio acc [mg] | −12,8 / 5,9 / 10,2 | −19,2 / 1,9 / 8,6 | −20,9 / 4,0 / 1,4 |
+| Escala acc | 0,993 / 0,995 / 0,993 | 1,001 / 1,001 / 0,995 | 1,006 / 1,001 / 0,989 |
+
+- Elipsoide: resíduo 0,07 mg RMS, desalinhamento < 1 mrad.
+- Giroscópio (A a frio): desvio (−0,19; −0,59; −0,32) °/s; com a temperatura
+  +4 / −20 / +10 m°/s/°C (24,6 → 26,0 °C); ruído 0,0048 / 0,0035 / 0,0033
+  °/s/√Hz e instabilidade ~0,002 °/s (Allan só nos 385–1058 s; com os toques
+  o x dava 0,009); acelerómetro 0,08–0,09 mg/√Hz.
+- D: acelerómetro e giroscópio calibrado concordam a < 1° até 60° (paragens
+  16/31/45/60/73/81° na 1.ª série, iguais na 2.ª); acima de ~75° o rolamento
+  deixa de estar definido (Euler). O giroscópio **sem** calibrar deriva −60°
+  em 2 min.
+- E: depois de 20 s a mexer à vontade, de volta à marca o giroscópio erra
+  ~1,7° no rolamento e ~1,8° na arfagem face ao acelerómetro.
+- D2: o kit mexeu nos primeiros 9,7 s, por isso o giroscópio parte da
+  atitude errada; serve só para o acelerómetro durante os abanões.
+- `t2_calibracao.py` ganhou `--mao` e `--allan T0 T1`; `t3_t4_orientacao.py`
+  ganhou `--mao` (limites de parado 1,5 °/s / 0,015 g).
+
+Gravações fora de tempo (o movimento não coincidiu com o guião) estão em
+`data/descartados/`. À mão nunca fica tão quieto como no robô: o
+`verificar_mao.py` usa limites de "parado" próprios por ensaio (B/B2/E 1 °/s,
+D/D2 1,5 °/s, F 8 °/s com 1 s), e o `_passos.json` dá a hora de cada passo.
+
+Ferramentas novas:
+- `src/verificar_mao.py` — verifica cada ensaio à mão logo depois de gravar
+  (taxa, falhas, \|a\|, e o que cada ensaio precisa: 6 faces no B, posições
+  espalhadas no B2, paragens no D, parado no fim do E e nos gestos) e diz o
+  que falta gravar.
+- `src/sessao_mao.py` — sessão guiada: os ensaios à mão **com os mesmos
+  ângulos e tempos dos do robô** (D = inclinacoes 0..90° de 15° com 5 s
+  parado; D2 = abanar a 30° e 60°; F1 = acenar ±30° a 0,5 Hz, 5 ciclos;
+  F2 = soco de 300 mm em 2 s), com contagem decrescente e bips, e guarda
+  `<ficheiro>_passos.json` com a hora de cada passo (dá o ângulo de cada
+  paragem à análise, como as juntas no robô). ~30 min a gravar.
+- `LISTA_ENSAIOS_MAO.md` — lista com o comando de cada ensaio.
 
 ## Tarefa 1 — Modelos ✅
 
@@ -114,39 +183,109 @@ Escrita no relatório (`secoes/t1.tex`). Modelos com matriz 3×3 completa
   os mesmos métodos sem robô, comparados com os ângulos ditos no vídeo.
 - ❌ Figura 5 (varrimento de inclinação com verdade, os três métodos e o erro).
 
-## Tarefa 5 — Fusão ❌
+## Tarefa 5 — Fusão 🟡 (código e resultados ✅, falta escrever)
 
-**Feito:** métodos escritos no relatório (`secoes/t5.tex`), incluindo os três
-critérios do peso dinâmico e o ensaio D3. Dados do robô prontos (abanar,
-vaivém e acenar em duas sessões: ajustar numa, avaliar na outra).
+**Feito (02/12):** `src/t5_fusao.py` — CI na vertical (não em ângulos de
+Euler: sem singularidade a 90°), previsão pelo giroscópio, medida a/|a|;
+w fixo varrido (0 e 10⁻⁵…1) e peso dinâmico (P_a aumenta com ||a|−1|, |ω|
+e a inovação). R do acelerómetro = **0,8°**, o ruído com os servos ligados
+(`motores_ligados`), não o da mesa (0,12°). w e limiares escolhidos na
+sessão 1 do robô e avaliados na sessão 2. Calibração do robô
+(`calibracao_robo.json`); partida igual para todos (pose do robô no 1.º instante).
+
+```
+.venv\Scripts\python src	5_fusao.py --mao     # ~3 min; figuras em resultados/t5/
+```
+
+Erro de inclinação na sessão 2, RMS / máx [°]:
+
+| Método | inclinações (D) | abanar (D2) | vaivém (D3) | acenar |
+|---|---|---|---|---|
+| Acelerómetro (T3) | 1,73 / 12,4 | 3,10 / 16,7 | 3,54 / 20,5 | 2,59 / 14,1 |
+| Giroscópio (T4) | 1,55 / 2,8 | 0,84 / 1,5 | 0,66 / 1,2 | 0,67 / 1,6 |
+| **CI, melhor w fixo (2·10⁻⁴)** | **0,92 / 1,5** | 0,25 / 0,57 | 0,13 / 0,40 | 0,42 / 1,2 |
+| CI dinâmico, ‖a‖−1 (0,01 g) | 0,93 / 1,7 | **0,18 / 0,31** | **0,11 / 0,34** | **0,40 / 1,3** |
+| CI dinâmico, \|ω\| (150 °/s) | 0,95 / 1,4 | 0,39 / 0,79 | 0,25 / 0,58 | 0,50 / 1,3 |
+| CI dinâmico, inovação (2°) | 0,93 / 1,7 | 0,25 / 0,54 | 0,13 / 0,38 | 0,44 / 1,3 |
+
+Conclusões:
+- A CI é melhor que cada um sozinho em todos os ensaios: ~2–5× menos erro
+  que o giroscópio e ~10–30× menos que o acelerómetro.
+- O melhor w fixo de cada ensaio fica entre 1,6·10⁻⁴ e 6·10⁻⁴ (abanar 2,5·10⁻⁴,
+  vaivém 2,5·10⁻⁴, acenar 6·10⁻⁴); fora disso o erro sobe depressa (w = 10⁻²
+  dá 4–8× mais). w = 2·10⁻⁴ equivale a o acelerómetro corrigir o giroscópio
+  com uma constante de tempo de ~30 s (k ≈ w por amostra).
+- O inclinações da sessão 1 (11:33, 1.ª volta, com solavanco) dava melhor w
+  = 10⁻², e é por isso que não se ajusta num ensaio só. No inclinações a curva
+  é quase plana (~0,9–1,1°): o erro aí vem de outra coisa (escala/montagem a
+  ângulos grandes), não do peso.
+- O peso dinâmico com ||a|−1| ganha 10–30 % no abanar e no vaivém. **No robô o
+  critério ||a|−1| não falhou no vaivém** (contra o previsto em t5.tex): com
+  limiar 0,01 g apanha mesmo os 0,1–0,2 g de lado, porque o |a| também
+  oscila. O |ω| é o pior (as translações não rodam). Juntar os três, com os
+  limiares escolhidos na sessão 1, ficou igual à inovação sozinha.
+- Figuras: `resultados/t5/fusao_w.png` (figura 6: erro × w, mínimos, w
+  efetivo no abanar) e `fusao_tempo.png` (figura 5: abanar, os 4 métodos e o
+  erro); `fusao_2026-12-02_*.png` para o D/D2 à mão (sem verdade).
 
 **Falta:**
-- ❌ Código da CI com peso fixo: varrer o parâmetro, erro RMS contra a verdade
-  do robô (o que o enunciado pede).
-- ❌ O melhor peso fixo no ensaio lento e no com abanões. *Porquê:* mostrar
-  que os mínimos caem em sítios diferentes, logo um valor fixo não chega.
-- ❌ Peso dinâmico com os três critérios; D3 (vaivém) mostra a falha do
-  critério |a| ≈ 1 g na horizontal.
-- ❌ R ou peso com o ruído **do robô**, não da mesa (a vibração dos servos).
-- ❌ Figura 6 (erro em função do parâmetro, mínimos, peso dinâmico).
+- ❌ Passar a tabela e as figuras para `secoes/t5.tex` (Photos/fusao_*.png),
+  corrigir a frase sobre o vaivém e pôr P_a, P_g e os limiares.
 - ❌ Extra: Kalman como comparação (a confirmar com o professor).
 
-## Tarefa 6 — Gestos ❌
+## Tarefa 6 — Gestos 🟡 (código e resultados ✅, falta escrever)
 
-**Feito:** métodos no relatório (`secoes/t6.tex`), incluindo a correção da
-deriva entre repousos. Dados do robô: acenar (2), deriva (meia velocidade e
-normal).
+**Feito (02/12):** `src/t6_gestos.py` — orientação pela CI da Tarefa 5
+(w fixo 1,6·10⁻⁴; dinâmico ||a|−1| com 0,01 g), a_mundo = R·a − g, dupla
+integração e **correção entre repousos** (repousos detetados só pela IMU;
+v = 0 neles e rampa de velocidade entre eles). Robô: ensaio deriva a
+velocidade normal (`120335`) e a meia velocidade (`120210`) e acenar
+(`121712`), contra a posição do robô. Mão: F1_4 e F2_2 de 02/12.
+
+```
+.venv\Scripts\python src	6_gestos.py      # figuras em resultados/t6/ (deriva.png = fig. 8, gestos.png = fig. 7)
+```
+
+Robô, erro de posição [cm] — na ponta do soco / máximo / final:
+
+| Variante | deriva normal | deriva meia vel. | acenar |
+|---|---|---|---|
+| sem calibrar, sem correção | 218 / 49 700 / 49 700 | 764 / 227 600 | 1 408 / 23 780 |
+| calibrado, sem correção | 17 / 2 246 / 2 246 | 53 / 8 855 | 105 / 1 898 |
+| **calibrado + repousos** | **2,6** / 24 / 24 | **6,4 / 9,9 / 6,3** | 33 / 64 |
+| calibrado + repousos, orientação só do giroscópio | 2,4 / 18 / 18 | 5,3 / 6,3 / 6,1 | 49 / 104 |
+
+- Sem correção o erro segue a previsão ½·b·t²: com b = 21 mg (desvio por
+  calibrar) e com b = g·sin 0,4° (o erro de inclinação que sobra depois da
+  fusão) — a curva "calibrado" fica mesmo em cima desta última. Ou seja,
+  depois de calibrar, o que limita a posição é a inclinação, não o desvio.
+- Com repousos: o soco (300 mm) fica a 2,6 cm na ponta à velocidade normal.
+  O quadrado só sai bem a meia velocidade, onde as paragens de 0,5 s nos
+  cantos são detetadas (7 repousos): 13 × 19 cm para 15 × 20 cm, erro final
+  6 cm. A velocidade normal só se detetam 4 repousos e o quadrado deforma-se
+  (24 cm de erro): **sem repouso a cada ~2 s a posição perde-se**.
+- O acenar (10 s sem parar) não tem repousos a meio: 33–64 cm de erro; a
+  posição de um gesto contínuo não se consegue, a orientação sim (0,4° RMS
+  na Tarefa 5).
+- A orientação só do giroscópio dá posição igual ou ligeiramente melhor que a
+  CI no soco: durante a translação o acelerómetro "vê" inclinação falsa e a
+  CI deixa-a entrar um pouco.
+
+Mão (sem verdade):
+- **F2 soco** (`151258`): 24,5 cm de distância máxima para 30 cm da régua
+  (−18 %), volta a 9,9 cm da partida; sem correção 347 cm. O acelerómetro
+  sozinho indica até 20–40° de inclinação falsa durante o soco; a CI e o
+  giroscópio ~5° (a mão quase não roda).
+- **F1 acenar** (`151026`): rotação até ~60° desde a partida, 5 oscilações
+  de ~40–50° pico a pico (o guião pedia ±30°); o acelerómetro sozinho
+  exagera até 100° (aceleração centrípeta). Posição: sem repousos a meio,
+  ~50 cm de erro — não se usa.
 
 **Falta:**
-- ❌ **F1 e F2 à mão** (acenar e soco, 5 de cada). *Porquê:* o enunciado pede
-  o gesto com o dispositivo na mão; o robô entra como validação.
-- ❌ Código: orientação com o melhor parâmetro; trajetória por dupla
-  integração; correção entre repousos (rampa de velocidade).
-- ❌ Ensaio G: posição estimada contra a do robô e contra a previsão ½·b·t²,
-  com e sem calibração e com e sem a correção.
-- ❌ Comparar meia velocidade com velocidade normal no deriva (o mesmo
-  percurso, erros diferentes).
-- ❌ Figuras 7 e 8.
+- ❌ Passar para `secoes/t6.tex` (Photos/deriva.png, Photos/gestos.png,
+  números acima; responder às 4 perguntas do 	odo).
+- ❌ Fotogramas do vídeo na figura dos gestos (opcional).
+- ❌ Perguntar ao professor se a Tarefa 6 pede também a posição.
 
 ## Vídeos 🟡
 
