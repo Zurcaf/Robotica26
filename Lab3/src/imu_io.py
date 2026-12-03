@@ -80,20 +80,30 @@ def _ler_meta(linhas: list[str]) -> dict:
     return meta
 
 
+def ler_texto(caminho) -> str:
+    """Texto do ficheiro em UTF-8; se não for (gravado no Windows antes de se
+    fixar a codificação: as notas com ± e ° saíram em cp1252), lê como cp1252."""
+    dados = Path(caminho).read_bytes()
+    try:
+        return dados.decode("utf-8")
+    except UnicodeDecodeError:
+        return dados.decode("cp1252")
+
+
 def ler(caminho: str | Path) -> Registo:
     caminho = Path(caminho)
     comentarios, n_cab = [], 0
-    with open(caminho) as f:
-        for ln in f:
-            n_cab += 1
-            if ln.startswith("#"):
-                comentarios.append(ln[1:].strip())
-            else:
-                nomes = ln.strip().split(",")
-                break
+    linhas = ler_texto(caminho).splitlines()
+    for ln in linhas:
+        n_cab += 1
+        if ln.startswith("#"):
+            comentarios.append(ln[1:].strip())
+        else:
+            nomes = ln.strip().split(",")
+            break
     meta = _ler_meta(comentarios)
     meta["comentarios"] = comentarios
-    x = np.loadtxt(caminho, delimiter=",", skiprows=n_cab, ndmin=2)
+    x = np.loadtxt(linhas[n_cab:], delimiter=",", ndmin=2)
     d = {n: x[:, i] for i, n in enumerate(nomes)}
     t_us = d["t_us"].astype(np.int64)
     voltas = np.cumsum(np.diff(t_us, prepend=t_us[0]) < 0)   # micros() dá a volta
@@ -121,7 +131,7 @@ def escrever(caminho: str | Path, t_s, acc_g, gyro_dps, temp_c, meta: dict,
     t_us = (np.round(np.asarray(t_s) * 1e6).astype(np.int64)) % 2**32
     if t_host is None:
         t_host = np.asarray(t_s, float)
-    with open(caminho, "w") as f:
+    with open(caminho, "w", encoding="utf-8") as f:
         for c in comentarios:
             f.write(f"# {c}\n")
         f.write("# " + " ".join(f"{k}={v}" for k, v in meta.items()) + "\n")

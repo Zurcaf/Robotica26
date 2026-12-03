@@ -46,6 +46,10 @@ def main():
     ap.add_argument("--seis"), ap.add_argument("--acaso")
     ap.add_argument("--parado"), ap.add_argument("--rotacao")
     ap.add_argument("--saida", default=None)
+    ap.add_argument("--allan", nargs=2, type=float, metavar=("T0", "T1"),
+                    help="variância de Allan só entre T0 e T1 s do --parado (troço sem toques)")
+    ap.add_argument("--mao", action="store_true",
+                    help="posições pousadas à mão: aceita parado com balouço até 1 dps / 0.01 g")
     a = ap.parse_args()
     if a.sim:
         s = DADOS / "sim"
@@ -68,7 +72,7 @@ def main():
         if not f:
             continue
         r = imu_io.ler(f)
-        tr = cal.troços_parados(r)
+        tr = cal.troços_parados(r, lim_w=1.0, lim_a=0.01) if a.mao else cal.troços_parados(r)
         am, gm, _ = cal.medias(r, tr)
         print(f"{Path(f).name}: {len(tr)} troços parados")
         if nome == "seis posições":
@@ -127,8 +131,11 @@ def main():
         tt = cal.giro_temperatura(r, tr)
         C.temp_g, C.temp_ref = np.asarray(tt["declive"]).tolist(), tt["temp_ref"]
         C.bias_g = (np.asarray(tt.get("ordenada", b))).tolist()
-        tau, ad = cal.allan(r.gyro, r.fs)
-        tau_a, ad_a = cal.allan(r.acc, r.fs)
+        ja = slice(None) if not a.allan else (r.t >= a.allan[0]) & (r.t <= a.allan[1])
+        if a.allan:
+            print(f"Allan só entre {a.allan[0]:.0f} e {a.allan[1]:.0f} s")
+        tau, ad = cal.allan(r.gyro[ja], r.fs)
+        tau_a, ad_a = cal.allan(r.acc[ja], r.fs)
         n_w, bi_w = cal.ruido_de_allan(tau, ad)
         n_a, bi_a = cal.ruido_de_allan(tau_a, ad_a)
         print(f"\n{Path(a.parado).name}: {r.t[-1]:.0f} s, {r.fs:.0f} Hz, "

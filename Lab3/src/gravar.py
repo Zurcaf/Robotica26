@@ -99,7 +99,7 @@ class Gravador:
 
     def _ler_porta(self):
         self.caminho.parent.mkdir(parents=True, exist_ok=True)
-        with serial.Serial(self.porta, self.baud, timeout=0.5) as s, open(self.caminho, "w") as f:
+        with serial.Serial(self.porta, self.baud, timeout=0.5) as s, open(self.caminho, "w", encoding="utf-8") as f:
             s.reset_input_buffer()          # abrir a porta reinicia o Uno
             comentarios = []
             t0 = time.time()

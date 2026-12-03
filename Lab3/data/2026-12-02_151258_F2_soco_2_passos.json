@@ -1,0 +1,32 @@
+{
+ "ensaio": "F2",
+ "nome": "F2_soco_2",
+ "robo": "deriva (soco 300 mm em 2 s)",
+ "passos": [
+  {
+   "t": 1796224379.9290726,
+   "passo": "PARADO no início da régua",
+   "dur": 4
+  },
+  {
+   "t": 1796224383.9328926,
+   "passo": "AVANÇAR 30 cm ao longo da régua (devagar)",
+   "dur": 2
+  },
+  {
+   "t": 1796224385.9356506,
+   "passo": "PARADO na ponta",
+   "dur": 1
+  },
+  {
+   "t": 1796224386.938547,
+   "passo": "VOLTAR ao início",
+   "dur": 2
+  },
+  {
+   "t": 1796224388.9416518,
+   "passo": "PARADO no início",
+   "dur": 4
+  }
+ ]
+}
