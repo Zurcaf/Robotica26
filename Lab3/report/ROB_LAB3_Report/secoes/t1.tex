@@ -5,7 +5,7 @@
 
 Designa-se por $\{s\}$ o referencial do sensor e por $\{w\}$ um referencial
 fixo, com $z$ vertical para cima; $R$ é a orientação de $\{s\}$ em $\{w\}$.
-As grandezas medidas levam til.
+As grandezas medidas são assinaladas com til.
 
 \paragraph{Acelerómetro.} Não mede a aceleração $\vect a$ do sensor, mas a
 força específica: a aceleração menos a gravidade
@@ -25,20 +25,18 @@ expressa em $\{s\}$:
 \med\omega = S_g\,\vect\omega + \vect b_g + \vect n_g ,
 \label{eq:gyro}
 \end{equation}
-com os mesmos três tipos de erro. O desvio $\vect b_g$ não é constante: muda
-cada vez que o sensor é ligado e com a temperatura~\cite{titterton2004}.
+com os mesmos três tipos de erro. O desvio $\vect b_g$ não é constante: varia de cada vez que o sensor é ligado e com a temperatura~\cite{titterton2004}.
 
 \paragraph{Montagem.} O integrado não está alinhado com o suporte. A rotação
 $R_{ms}$ entre os eixos do sensor e os da ferramenta do robô, e a posição
 $\vect r$ do sensor em relação ao eixo de rotação, entram nas medições: um
-acelerómetro a uma distância $\vect r$ do eixo mede a mais
-$\vect\alpha\times\vect r + \vect\omega\times(\vect\omega\times\vect r)$.
+acelerómetro a uma distância $\vect r$ do eixo mede adicionalmente $\vect\alpha\times\vect r + \vect\omega\times(\vect\omega\times\vect r)$.
 
 \paragraph{Parâmetros a estimar.} Tabela~\ref{tab:param}.
 
 \begin{table}[H]
 \centering
-\caption{Parâmetros dos modelos e ensaio de onde se tira cada um.}
+\caption{Parâmetros dos modelos e ensaio em que cada um é estimado.}
 \label{tab:param}
 \small
 \begin{tabularx}{\textwidth}{@{}lLcl@{}}
@@ -58,8 +56,8 @@ $R_{ms}$, $\vect r$ & orientação e posição do sensor no suporte & 3 + 3 & B2
 \end{table}
 
 \begin{destaque}
-\textbf{Porque é que estes parâmetros importam:} as Tarefas 4 e 6 integram as
+\textbf{Importância destes parâmetros:} as Tarefas 4 e 6 integram as
 medições no tempo. Um desvio $b_g$ no giroscópio dá um erro de orientação
 $b_g\,t$; um desvio $b$ na aceleração dá um erro de posição
-$\tfrac12\,b\,t^2$. Erros pequenos e constantes deixam de ser pequenos.
+$\tfrac12\,b\,t^2$. Erros pequenos e constantes tornam-se dominantes ao fim de poucos segundos.
 \end{destaque}

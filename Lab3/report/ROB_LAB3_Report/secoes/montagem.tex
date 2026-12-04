@@ -7,13 +7,15 @@
 acelerómetro e um giroscópio de três eixos no mesmo integrado
 (ICM-20600~\cite{icm20600}); o magnetómetro não é usado. Está ligada por
 I\textsuperscript{2}C a um Arduino Uno, que lê os seis valores e os envia por
-porta série para o portátil, uma linha por amostra: o instante (relógio do
-Arduino, em microssegundos), a aceleração em m\emph{g} e a velocidade angular
-em \si{\degree\per\second}. Guardam-se sempre os dados em bruto; toda a
-correção é feita depois.
-\todo{taxa de amostragem conseguida e alterações ao \emph{sketch} da cadeira
-(velocidade da porta série, gamas dos sensores); se a biblioteca der a
-temperatura do integrado, gravá-la também.}
+porta série para o portátil, uma linha por amostra. O \emph{sketch} da
+cadeira usa uma biblioteca que arredonda a velocidade angular a
+\SI{1}{\degree\per\second}, mais do que o desvio que se quer medir, e fornece valores incorretos de temperatura abaixo de \SI{25}{\celsius}. Escreveu-se por isso um \emph{sketch}
+que lê os registos do integrado diretamente e envia as contagens em bruto:
+instante (relógio do Arduino), aceleração, velocidade angular e temperatura,
+a \SI{200}{\hertz}, com gamas de $\pm 4\,g$ e
+$\pm\SI{500}{\degree\per\second}$, o filtro interno a cerca de
+\SI{95}{\hertz} e a porta série a \num{500000}~baud. Em todos os ensaios a taxa
+foi de \SI{200}{\hertz}, sem amostras perdidas. Todas as correções são aplicadas em pós-processamento, no portátil.
 
 \paragraph{O robô como referência.} Para conhecer a orientação e a posição
 verdadeiras do sensor, o conjunto foi montado na pinça do UFactory Lite~6 do
@@ -21,48 +23,50 @@ Laboratório~2, com um suporte impresso em 3D que substitui um dos dedos
 (Figura~\ref{fig:montagem}). O robô executa movimentos programados e regista a
 sua pose a cada \SI{10}{\milli\second}; essa pose é a referência com que se
 comparam as estimativas. Os dois registos (robô e IMU) são gravados no mesmo
-portátil e alinhados no tempo por um movimento brusco no início de cada
-ensaio. \todo{confirmar o método de sincronização e a incerteza que deixa.}
+portátil, com a hora do computador. O relógio do Arduino é convertido para
+essa hora por uma reta, e o desfasamento residual é o valor que maximiza a sobreposição entre o módulo da velocidade angular do robô e o do giroscópio. Em todos os ensaios, situou-se entre $-5$ e \SI{-10}{\milli\second}.
 
-Três limitações desta referência: é a pose que o controlador do robô indica,
-e não uma medição externa; os motores acrescentam vibração, pelo que os
-ensaios de ruído se fazem com o sensor pousado na mesa; e o robô conhece a
+Esta referência tem três limitações: é a pose que o controlador do robô indica,
+e não uma medição externa; os motores acrescentam vibração, pelo que os ensaios de ruído são realizados com o sensor pousado na mesa
+(Secção~\ref{sec:calib}); e o robô conhece a
 orientação em relação à sua base, não à gravidade, pelo que a inclinação da
-mesa é estimada junto com a calibração.
+mesa é estimada juntamente com a calibração.
 
 \begin{figure}[H]
 \centering
-\fig{Photos/montagem.png}{0.7\textwidth}
-\caption{\todo{fotografia do sensor montado na pinça, com os eixos do
-integrado e os da ferramenta desenhados por cima; ao lado, o suporte.}}
+\fig{Photos/montagem.jpg}{0.8\textwidth}
+\caption{À esquerda, o conjunto montado na pinça do Lite~6. À direita, o
+suporte (laranja), que substitui um dedo: a placa da IMU (verde, com o
+integrado a preto) fica numa posição conhecida pelo desenho, por baixo do
+Arduino, que assenta nos espaçadores (amarelo).}
 \label{fig:montagem}
 \end{figure}
 
-\paragraph{Ensaios.} A Tabela~\ref{tab:ensaios} lista os ensaios e a que
-tarefa servem. Todos começam e acabam com o sensor parado durante 5 a
-\SI{10}{\second}, e todos foram filmados (ligações no fim do relatório).
+\paragraph{Ensaios.} A Tabela~\ref{tab:ensaios} lista os ensaios e as tarefas a que se destinam. Os do robô foram gravados a 20/11 e os feitos à mão a 02/12,
+com o mesmo sensor. Todos começam e acabam com o sensor parado, e todos foram
+filmados (ligações no fim do relatório).
 
 \begin{table}[H]
 \centering
-\caption{Ensaios realizados. \todo{preencher datas, durações e repetições
-reais.}}
+\caption{Ensaios realizados. ``$\times 2$'' indica duas sessões no robô: uma
+para ajustar, outra para verificar.}
 \label{tab:ensaios}
 \small
-\begin{tabularx}{\textwidth}{@{}clLc@{}}
+\begin{tabularx}{\textwidth}{@{}clLlc@{}}
 \toprule
 \rowcolor{tabcab}
- & Ensaio & O que se faz & Tarefas \\
+ & Ensaio & O que se faz & Onde & Tarefas \\
 \midrule
-A & Parado, longo & sensor na mesa, 10 a 30 min & 2 \\
-B & Seis posições & cada eixo para cima e para baixo & 2 \\
-B2 & Posições ao acaso & 15 a 20 orientações, paradas & 2 \\
-C & Rotação conhecida & uma junta do robô a velocidade constante, nos dois sentidos & 2 \\
-T & Temperatura & parado, do frio até estabilizar & 2 \\
-D & Inclinações conhecidas & varrimento de inclinação imposto pelo robô & 3, 4, 5 \\
-D2 & Inclinar com perturbação & o mesmo, com translação sobreposta & 3, 5 \\
-E & Mexer e voltar & regressa à pose inicial & 4 \\
-F & Gestos & acenar e soco, pelo robô e à mão & 6 \\
-G & Deriva da posição & parado e em trajetória conhecida & 6 \\
+A & Parado, longo & sensor na mesa, \SI{20}{\minute}, com o sensor inicialmente frio & mesa & 2 \\
+B & Seis posições & cada eixo para cima e para baixo & mão & 2 \\
+B2 & Orientações arbitrárias & 18 orientações paradas (17 no robô) & mão; robô $\times 2$ & 2 \\
+C & Rotação conhecida & juntas 5 e 6 a 30, 90 e \SI{140}{\degree\per\second}, nos dois sentidos & robô & 2 \\
+D & Inclinações & de \ang{0} a \ang{90} em passos de \ang{15}, parando em cada & robô $\times 2$; mão & 3, 4, 5 \\
+D2 & Inclinação com oscilação & a \ang{30} e \ang{60}, com oscilações de translação de $\pm\SI{10}{\milli\meter}$ a \SI{2}{\hertz} & robô $\times 2$; mão & 3, 5 \\
+D3 & Vaivém & $\pm\SI{50}{\milli\meter}$ de lado e na vertical, sem rodar & robô $\times 2$ & 5 \\
+E & Movimento livre e regresso & \SI{20}{\second} de movimento livre, regresso à marca & mão & 4 \\
+F & Gestos & acenar ($\pm\ang{30}$) e soco (\SI{300}{\milli\meter}) & robô $\times 2$; mão & 6 \\
+G & Deriva da posição & soco e quadrado de $150\times\SI{200}{\milli\meter}$, a duas velocidades & robô & 6 \\
 \bottomrule
 \end{tabularx}
 \end{table}

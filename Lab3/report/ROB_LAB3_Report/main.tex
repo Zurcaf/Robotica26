@@ -16,6 +16,8 @@
 \usepackage{float}
 \usepackage{amsmath}
 \usepackage{siunitx}
+\DeclareSIUnit{\g}{\textit{g}}
+\DeclareSIUnit{\rtHz}{\ensuremath{\sqrt{\mathrm{Hz}}}}
 \usepackage{caption}
 \usepackage[table]{xcolor}
 \usepackage{listings}
@@ -87,13 +89,19 @@
 
 \begin{abstract}
 \begin{caixaresumo}
-\todo{Resumo, a escrever no fim. Estrutura prevista: (1) o que se fez ---
-calibração de uma IMU (acelerómetro e giroscópio) com o robô Lite~6 como
-referência; inclinómetro, integração do giroscópio e fusão por
-\emph{Covariance Intersection}; estimação de dois gestos. (2) Os três ou
-quatro números principais: parâmetros estimados, erro de orientação de cada
-método, melhor parâmetro da fusão, deriva da posição prevista e medida.
-(3) A conclusão sobre até onde se pode confiar na trajetória estimada.}
+Calibrou-se uma IMU (acelerómetro e giroscópio) usando como referência o
+robô Lite~6, com o sensor montado na pinça num suporte impresso, e estimou-se
+a orientação e a trajetória de dois gestos. A calibração, ajustada numa
+sessão e verificada noutra, reduz o erro do acelerómetro parado de \ang{4.6}
+para \ang{0.8}; três métodos independentes concordam a menos de
+\SI{9}{\milli\g}. Contra a inclinação imposta pelo robô, o acelerómetro isolado tem erros até \ang{21} quando há aceleração e o giroscópio deriva
+\ang{1.5} por minuto; a fusão por \emph{Covariance Intersection} tem erro entre
+\num{0.1} e \ang{0.9}, com o melhor peso fixo em $2\cdot10^{-4}$ e um ganho de
+10 a \SI{30}{\percent} com peso dinâmico. A posição por dupla integração
+deriva como $\tfrac12 b t^2$, tal como previsto; com correção entre repousos,
+um soco de \SI{30}{\centi\meter} é estimado com \SI{2.6}{\centi\meter} de erro
+no robô; à mão, o mesmo gesto é estimado em \SI{24.5}{\centi\meter}. A orientação de um gesto contínuo
+é bem estimada; a posição só o é com repousos a cada poucos segundos.
 \end{caixaresumo}
 \end{abstract}
 
@@ -105,7 +113,7 @@ método, melhor parâmetro da fusão, deriva da posição prevista e medida.
 \input{secoes/t4}           % Tarefa 4 - orientação com o giroscópio
 \input{secoes/t5}           % Tarefa 5 - fusão (CI)
 \input{secoes/t6}           % Tarefa 6 - gestos e trajetória
-\input{secoes/extra}        % Para além do enunciado: controlar o robô com a mão
+% \input{secoes/extra}      % (não feito) Para além do enunciado: controlar o robô com a mão
 \input{secoes/comentario}   % comentário, contribuições, declaração de IA
 \input{secoes/videos}       % vídeos
 

@@ -10,7 +10,7 @@ o ângulo obtém-se somando os incrementos:
 \label{eq:int1d}
 \end{equation}
 
-A três dimensões não basta repetir esta soma para três ângulos, por duas
+A três dimensões não é suficiente repetir esta soma para três ângulos, por duas
 razões. As rotações não comutam: rodar em torno de $x$ e depois de $y$ não dá
 o mesmo que pela ordem inversa. E os eixos em que o giroscópio mede rodam com
 o sensor. Em vez de somar ângulos, compõem-se rotações: em cada amostra o
@@ -42,11 +42,14 @@ o sensor parado no início de cada ensaio, a inclinação vem do
 inclinómetro~\eqref{eq:incl}; a guinada inicial não é observável e fixa-se em
 zero.
 
-\paragraph{Limites.} O método responde depressa e não é afetado pela
-aceleração do sensor. Mas todo o erro na velocidade é somado e nunca sai: um
+\paragraph{Limitações.} O método responde depressa e não é afetado pela
+aceleração do sensor. No entanto, todo o erro na velocidade é integrado e nunca é corrigido: um
 desvio residual $\delta b_g$ acumula um erro $\delta b_g\,t$, e o ruído
-soma-se como um passeio aleatório. É a deriva.
+acumula-se como um passeio aleatório. É este o mecanismo da deriva.
 
-\todo{resultados no ensaio D (erro ao longo do tempo) e no E (erro ao
-regressar à pose inicial; deriva em \si{\degree\per\minute}), com e sem a
-calibração da Tarefa~2.}
+\paragraph{Resultados.} No ensaio D do robô (\SI{110}{\second}), com o
+desvio e a escala da Tarefa~2, o erro de inclinação cresce devagar até
+\ang{2.8} (RMS \ang{1.6}), cerca de \ang{1.5} por minuto, e não apresenta os picos do acelerómetro (Figura~\ref{fig:fusao}, a azul). Sem calibração, termina com \ang{60} de erro, que corresponde ao desvio de
+\SI{0.6}{\degree\per\second} integrado. Nos ensaios mais curtos o erro é
+menor (\ang{1.5} no D2, em \SI{53}{\second}). À mão, no ensaio E, após \SI{20}{\second} de movimento livre e regresso à marca, a orientação integrada
+difere da do acelerómetro em \ang{1.7} no rolamento e \ang{1.8} na arfagem.

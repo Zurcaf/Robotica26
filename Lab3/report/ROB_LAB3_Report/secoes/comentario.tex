@@ -6,23 +6,38 @@
 \subsection*{\textcolor{bom}{Pontos bons}}
 
 \begin{itemize}[itemsep=2pt]
-  \item \todo{a preencher com resultados: o que a referência do robô permitiu
-        afirmar; concordância entre métodos de calibração; previsão e medição
-        da deriva.}
+  \item O robô deu uma referência contínua da orientação e da posição. Com
+        ela, cada método tem um erro medido, e não apenas uma curva plausível.
+  \item A calibração foi ajustada numa sessão e verificada noutra, e a
+        rotação da placa no suporte saiu igual pelos dois sensores.
+  \item A deriva da posição foi prevista antes de medida, e a medição
+        coincidiu com a previsão.
+  \item A fusão reduziu o erro de inclinação para \num{0.1} a \ang{0.9},
+        com o peso escolhido em dados diferentes dos da avaliação.
 \end{itemize}
 
 \subsection*{\textcolor{mau}{O que não correu tão bem}}
 
 \begin{itemize}[itemsep=2pt]
-  \item \todo{limitações reais encontradas: taxa de amostragem, vibração do
-        robô, guinada sem referência, referência que é a do controlador.}
+  \item A referência é a pose que o controlador indica, não uma medição
+        externa, e os motores transmitem vibração ao sensor: no robô o ruído é 4 a 20
+        vezes o da mesa.
+  \item No ensaio D fica um erro de \ang{0.9} que nenhum peso da fusão elimina e cuja causa não foi identificada.
+  \item Os gestos à mão têm uma só gravação cada, e não há referência para
+        eles além da régua.
+  \item O ensaio da temperatura só cobriu \SI{2}{\celsius}.
+  \item A guinada não tem referência: deriva com o giroscópio.
 \end{itemize}
 
 \subsection*{\textcolor{azul}{O que podíamos melhorar}}
 
 \begin{itemize}[itemsep=2pt]
-  \item \todo{por exemplo: magnetómetro para a guinada; medição externa da
-        posição; compensação de temperatura; amostragem mais rápida.}
+  \item Usar o magnetómetro da placa para a guinada.
+  \item Repetir os gestos à mão e filmá-los com uma referência de posição.
+  \item Estimar o desvio do giroscópio durante o movimento, com um filtro de
+        Kalman, e comparar com a CI.
+  \item Compensar o desvio com a temperatura, depois de um ensaio com maior
+        variação.
 \end{itemize}
 
 % =============================================================================

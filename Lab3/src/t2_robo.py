@@ -151,6 +151,28 @@ def main():
         print(f"    giroscópio em movimento, erro |ω|: sem calibrar {np.median(e0):.2f} °/s, "
               f"calibrado {np.median(e1):.2f} °/s (mediana)")
     print(f"\nGravado: {a.saida}")
+    figura_giro(sc, M_g, b_g, Path(a.saida).with_name("t2_giro_robo.png"))
+
+
+def figura_giro(sessoes, M_g, b_g, out):
+    """Velocidade angular medida contra a do robô, por eixo, com a reta do ajuste."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    X, Y = zip(*[amostras_giro(s) for s in sessoes])
+    X, Y = np.vstack(X), np.vstack(Y)
+    fig, axs = plt.subplots(1, 3, figsize=(9, 3), sharey=True)
+    for j, (ax, nome) in enumerate(zip(axs, "xyz")):
+        mov = np.abs(X[:, j]) > 2
+        ax.plot(X[mov, j][::7], Y[mov, j][::7], ".", ms=1.5, color="C0", alpha=0.4, rasterized=True)
+        lim = np.array([-150, 150.0])
+        ax.plot(lim, M_g[j, j] * lim + b_g[j], "k", lw=0.8)
+        ax.set_title(f"eixo {nome}: declive {M_g[j, j]:.3f}, desvio {b_g[j]:+.2f} °/s", fontsize=9)
+        ax.set_xlabel("ω do robô [°/s]"), ax.grid(alpha=0.3)
+    axs[0].set_ylabel("ω medido [°/s]")
+    fig.tight_layout()
+    fig.savefig(out, dpi=200)
+    print(f"Figura: {out}")
 
 
 if __name__ == "__main__":
