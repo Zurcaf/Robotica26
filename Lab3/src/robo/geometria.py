@@ -27,12 +27,14 @@ from pathlib import Path
 import numpy as np
 
 LAB3 = Path(__file__).resolve().parents[2]
-LAB2_SRC = LAB3.parent / "Lab2" / "src"
+# Lab 2: no repositório está ao lado de Lab3/; na pasta de entrega vai dentro dela.
+LAB2 = LAB3 / "Lab2" if (LAB3 / "Lab2").is_dir() else LAB3.parent / "Lab2"
+LAB2_SRC = LAB2 / "src"
 sys.path.insert(0, str(LAB2_SRC))
 import config as C2                      # noqa: E402  (Lab 2: limites do robô)
 from kinematics import fk, ik_numeric    # noqa: E402
 
-CENA_LAB2 = LAB3.parent / "Lab2" / "models" / "lite6" / "swing_scene.xml"
+CENA_LAB2 = LAB2 / "models" / "lite6" / "swing_scene.xml"
 STL_SUPORTE = LAB3 / "modelos" / "suporte_imu" / "suporte_imu.stl"
 
 # ------------------------------------------------------------------ suporte

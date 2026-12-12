@@ -1,0 +1,62 @@
+{
+ "ensaio": "D2",
+ "nome": "D2_abanar",
+ "robo": "abanar (30° e 60°, abanões 2 Hz)",
+ "passos": [
+  {
+   "t": 1796223930.6231256,
+   "passo": "PARADO de nível",
+   "dur": 5
+  },
+  {
+   "t": 1796223935.6256416,
+   "passo": "ARFAGEM: inclinar para 30°",
+   "dur": 3
+  },
+  {
+   "t": 1796223938.6279154,
+   "passo": "30° — PARADO",
+   "dur": 3
+  },
+  {
+   "t": 1796223941.630283,
+   "passo": "30° — ABANAR de lado (~2 por segundo)",
+   "dur": 10
+  },
+  {
+   "t": 1796223951.6322415,
+   "passo": "30° — PARADO",
+   "dur": 3
+  },
+  {
+   "t": 1796223954.633602,
+   "passo": "ARFAGEM: inclinar para 60°",
+   "dur": 3
+  },
+  {
+   "t": 1796223957.6361163,
+   "passo": "60° — PARADO",
+   "dur": 3
+  },
+  {
+   "t": 1796223960.638369,
+   "passo": "60° — ABANAR de lado (~2 por segundo)",
+   "dur": 10
+  },
+  {
+   "t": 1796223970.6393523,
+   "passo": "60° — PARADO",
+   "dur": 3
+  },
+  {
+   "t": 1796223973.642069,
+   "passo": "voltar a 0°",
+   "dur": 4
+  },
+  {
+   "t": 1796223977.6437783,
+   "passo": "PARADO de nível",
+   "dur": 5
+  }
+ ]
+}

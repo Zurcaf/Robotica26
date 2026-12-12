@@ -1,0 +1,22 @@
+{
+ "ensaio": "F1",
+ "nome": "F1_acenar_4",
+ "robo": "acenar (±30° a 0,5 Hz, 5 ciclos)",
+ "passos": [
+  {
+   "t": 1796224228.2968032,
+   "passo": "PARADO",
+   "dur": 4
+  },
+  {
+   "t": 1796224232.2991204,
+   "passo": "ACENAR: um lado a cada bip (±30°)",
+   "dur": 10
+  },
+  {
+   "t": 1796224242.3011749,
+   "passo": "PARADO",
+   "dur": 4
+  }
+ ]
+}

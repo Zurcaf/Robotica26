@@ -131,8 +131,8 @@ t2_calibracao.py --mao --seis B_131058 --acaso B2_132016 --parado A_143924 --all
   (1,3° se a base fosse tomada como horizontal); giroscópio 1,5 → 0,23 °/s.
 - Rotação da placa no suporte: 4,27° (acelerómetro) e 4,32° (giroscópio),
   quase só em torno de z.
-- Ruído (ensaio A, patamar do espetro): 0,0036–0,0042 °/s/√Hz e
-  0,08–0,09 mg/√Hz; instabilidade do desvio 0,001–0,002 °/s.
+- Ruído (ensaio A, patamar do espetro, `t2_espetro.py`): 0,0041–0,0049
+  °/s/√Hz e 0,12 mg/√Hz; instabilidade do desvio 0,001–0,002 °/s.
 - Temperatura: +0,004 / −0,020 / +0,010 °/s/°C, com só 2 °C de variação.
 - **Risca a 9,5 Hz** no ensaio A, quase só no giroscópio x (0,09 °/s RMS):
   cresce com os toques na mesa e decai; não existe nos outros registos em
@@ -211,6 +211,15 @@ figuras estão em `Photos/` (cópias de `resultados/`). Por preencher:
 - `secoes/videos.tex`: ligações (um `\todo`).
 - `secoes/extra.tex` não entra (está comentado em `main.tex`).
 
+## Pasta de entrega 🟡
+
+`python preparar_entrega.py` (a partir de `Lab3/`) monta `entrega/` e cria
+`gr37_lab3.zip` (25 MB, fora do git): relatório, código, dados, resultados,
+modelo do suporte e a cinemática do Lab 2. O `entrega/README.md` é mantido à
+mão. Testado a 12/12: extraído para uma pasta isolada, todos os comandos do
+README correm e dão os números do relatório. **Voltar a correr o script
+depois de fechar o relatório** (avisa enquanto houver `\todo`).
+
 ## Vídeos 🟡
 
 - ✅ 21 vídeos de 20/11 em `video/media/ensaios_2026-11-20/` (fora do git,
@@ -233,7 +242,8 @@ figuras estão em `Photos/` (cópias de `resultados/`). Por preencher:
 2. **Grupo:** contribuição dos membros e declaração de uso de IA.
 3. **Grupo:** publicar os vídeos e pôr as ligações.
 4. Fazer as perguntas ao professor; se o Kalman for pedido, comparar com a CI.
-5. Tirar os `\todo` e montar a pasta de entrega (relatório, código, dados).
+5. Com o relatório fechado: `python preparar_entrega.py`, acrescentar a
+   ligação dos vídeos ao `entrega/README.md` e submeter o `gr37_lab3.zip`.
 
 Opcional, se houver tempo: repetir os gestos à mão (há uma gravação de
 cada); 1 min em repouso noutra superfície, para saber de onde vem a risca a

@@ -1,0 +1,152 @@
+{
+ "ensaio": "D",
+ "nome": "D_inclinacoes_1",
+ "robo": "inclinacoes (0..90°, 15°, 5 s)",
+ "passos": [
+  {
+   "t": 1796223709.676743,
+   "passo": "PARADO de nível (0°)",
+   "dur": 5
+  },
+  {
+   "t": 1796223714.681021,
+   "passo": "ROLAMENTO (inclinar para o lado): inclinar para 15°  (dizer «15» em voz alta)",
+   "dur": 3
+  },
+  {
+   "t": 1796223717.6832685,
+   "passo": "ROLAMENTO (inclinar para o lado) 15° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223722.685608,
+   "passo": "ROLAMENTO (inclinar para o lado): inclinar para 30°  (dizer «30» em voz alta)",
+   "dur": 3
+  },
+  {
+   "t": 1796223725.6885395,
+   "passo": "ROLAMENTO (inclinar para o lado) 30° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223730.6908312,
+   "passo": "ROLAMENTO (inclinar para o lado): inclinar para 45°  (dizer «45» em voz alta)",
+   "dur": 3
+  },
+  {
+   "t": 1796223733.6939752,
+   "passo": "ROLAMENTO (inclinar para o lado) 45° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223738.6969938,
+   "passo": "ROLAMENTO (inclinar para o lado): inclinar para 60°  (dizer «60» em voz alta)",
+   "dur": 3
+  },
+  {
+   "t": 1796223741.6994703,
+   "passo": "ROLAMENTO (inclinar para o lado) 60° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223746.7010317,
+   "passo": "ROLAMENTO (inclinar para o lado): inclinar para 75°  (dizer «75» em voz alta)",
+   "dur": 3
+  },
+  {
+   "t": 1796223749.7036736,
+   "passo": "ROLAMENTO (inclinar para o lado) 75° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223754.7056582,
+   "passo": "ROLAMENTO (inclinar para o lado): inclinar para 90°  (dizer «90» em voz alta)",
+   "dur": 3
+  },
+  {
+   "t": 1796223757.7084422,
+   "passo": "ROLAMENTO (inclinar para o lado) 90° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223762.7106352,
+   "passo": "ROLAMENTO (inclinar para o lado): voltar a 0°",
+   "dur": 4
+  },
+  {
+   "t": 1796223766.7123034,
+   "passo": "ROLAMENTO (inclinar para o lado) 0° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223771.7146807,
+   "passo": "ARFAGEM (inclinar para a frente): inclinar para 15°  (dizer «15» em voz alta)",
+   "dur": 3
+  },
+  {
+   "t": 1796223774.7167842,
+   "passo": "ARFAGEM (inclinar para a frente) 15° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223779.7196388,
+   "passo": "ARFAGEM (inclinar para a frente): inclinar para 30°  (dizer «30» em voz alta)",
+   "dur": 3
+  },
+  {
+   "t": 1796223782.7219026,
+   "passo": "ARFAGEM (inclinar para a frente) 30° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223787.723184,
+   "passo": "ARFAGEM (inclinar para a frente): inclinar para 45°  (dizer «45» em voz alta)",
+   "dur": 3
+  },
+  {
+   "t": 1796223790.7246306,
+   "passo": "ARFAGEM (inclinar para a frente) 45° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223795.729777,
+   "passo": "ARFAGEM (inclinar para a frente): inclinar para 60°  (dizer «60» em voz alta)",
+   "dur": 3
+  },
+  {
+   "t": 1796223798.7318895,
+   "passo": "ARFAGEM (inclinar para a frente) 60° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223803.7348695,
+   "passo": "ARFAGEM (inclinar para a frente): inclinar para 75°  (dizer «75» em voz alta)",
+   "dur": 3
+  },
+  {
+   "t": 1796223806.737549,
+   "passo": "ARFAGEM (inclinar para a frente) 75° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223811.7404284,
+   "passo": "ARFAGEM (inclinar para a frente): inclinar para 90°  (dizer «90» em voz alta)",
+   "dur": 3
+  },
+  {
+   "t": 1796223814.7425873,
+   "passo": "ARFAGEM (inclinar para a frente) 90° — PARADO",
+   "dur": 5
+  },
+  {
+   "t": 1796223819.7455776,
+   "passo": "ARFAGEM (inclinar para a frente): voltar a 0°",
+   "dur": 4
+  },
+  {
+   "t": 1796223823.7477686,
+   "passo": "ARFAGEM (inclinar para a frente) 0° — PARADO",
+   "dur": 5
+  }
+ ]
+}

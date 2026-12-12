@@ -1,0 +1,27 @@
+{
+ "ensaio": "E",
+ "nome": "E_mexer_parar_1",
+ "robo": "(só à mão)",
+ "passos": [
+  {
+   "t": 1796224001.1614444,
+   "passo": "PARADO na marca",
+   "dur": 5
+  },
+  {
+   "t": 1796224006.1647458,
+   "passo": "MEXER à vontade (rodar, inclinar, levantar)",
+   "dur": 20
+  },
+  {
+   "t": 1796224026.1678662,
+   "passo": "POUSAR exatamente na marca",
+   "dur": 5
+  },
+  {
+   "t": 1796224031.1691272,
+   "passo": "PARADO na marca — não tocar",
+   "dur": 120
+  }
+ ]
+}

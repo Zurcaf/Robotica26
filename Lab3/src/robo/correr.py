@@ -15,7 +15,7 @@ juntas em cada ciclo. Acaba com 3 s parado e grava:
 As duas usam a hora do computador (t_host), que serve para as sincronizar.
 
 Segurança: só se enviam planos que passaram em verificar.py. Mão no botão
-de emergência. A IP do robô vem do Lab 2 (config.ROBOT_IP ou LITE6_IP).
+de emergência. O IP do robô vem do Lab 2 (config.ROBOT_IP ou LITE6_IP).
 """
 from __future__ import annotations
 

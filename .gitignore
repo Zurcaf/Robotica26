@@ -127,3 +127,6 @@ Lab3/data/planos/
 Paper/cache/
 Lab3/video/media/
 Paper/videos/
+
+# ===== Lab3: zip de entrega (gera-se com preparar_entrega.py) =====
+Lab3/*.zip
