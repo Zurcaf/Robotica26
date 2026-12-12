@@ -12,18 +12,15 @@ $\vect a = (a_x;\,a_y;\,a_z)$ a medição corrigida,
 \label{eq:incl}
 \end{equation}
 onde $\phi$ é o rolamento e $\theta$ a arfagem. A rotação em torno da
-vertical não altera a gravidade vista pelo sensor, pelo que não é observável.
+vertical não altera a gravidade vista pelo sensor, pelo que não é
+observável. O método é ruidoso, porque cada estimativa usa uma só amostra, e
+assume aceleração nula: qualquer aceleração do sensor é lida como inclinação.
 
-O método tem duas limitações. É ruidoso, porque cada estimativa usa uma só amostra, e assume aceleração nula: qualquer aceleração do sensor é lida como
-inclinação. O módulo da medição indica quando isso acontece, porque se afasta
-de $1\,g$.
-
-\paragraph{Resultados.} No robô, contra a inclinação que ele impõe, o erro do
-inclinómetro calibrado tem RMS de \ang{1.7} no ensaio D e chega a \ang{12}
-durante os movimentos entre paragens. Com oscilações de translação (D2) o RMS sobe para
-\ang{3.1} e o máximo para \ang{17}; no vaivém (D3), sem qualquer rotação,
-indica até \ang{21} de inclinação inexistente
-(Figura~\ref{fig:fusao}, a laranja). Parado, o erro fica abaixo de \ang{1}
-(Secção~\ref{sec:calib}). À mão, nas paragens do ensaio D, concorda com o
-giroscópio a menos de \ang{1} até \ang{60}; acima de \ang{75} de arfagem o
-rolamento deixa de estar definido.
+\paragraph{Resultados.} Contra a inclinação imposta pelo robô, o erro tem
+RMS de \ang{1.4} no ensaio D e atinge \ang{12} nos movimentos entre paragens.
+Com oscilações de translação (D2) o RMS sobe para \ang{3.1} e o máximo para
+\ang{17}; no vaivém (D3), sem qualquer rotação, indica até \ang{21} de
+inclinação inexistente (Figura~\ref{fig:fusao}, a laranja). Em repouso, o
+erro é de \ang{0.2}. Nos ensaios manuais, nas paragens do ensaio D, concorda
+com o giroscópio a menos de \ang{1} até \ang{60}; acima de \ang{75} de
+arfagem o rolamento deixa de estar definido.

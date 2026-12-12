@@ -14,6 +14,7 @@ Sincronização, em dois passos:
 from __future__ import annotations
 
 import ast
+import json
 import re
 import sys
 from pathlib import Path
@@ -63,9 +64,30 @@ def _w_norma(R, t):
     return np.r_[np.linalg.norm(np.degrees(w), axis=1), 0.0]
 
 
-def verdade_para_imu(reg, robo_csv, janela=0.5):
+CAL_ROBO = Path(__file__).resolve().parents[2] / "resultados" / "real" / "calibracao_robo.json"
+
+
+def rotacao_base(inclinacao):
+    """Rotação da base do robô para um referencial com z na vertical verdadeira.
+    `inclinacao` = (x, y) em graus: componentes horizontais da vertical vista na
+    base (a mesa do robô não está nivelada). None = lê o valor estimado por
+    t2_robo.py (calibracao_robo.json); sem ficheiro, base nivelada."""
+    if inclinacao is None:
+        inclinacao = (0.0, 0.0)
+        if CAL_ROBO.exists():
+            inclinacao = json.loads(CAL_ROBO.read_text()).get("notas", {}).get("inclinacao_base_graus", inclinacao)
+    cima = np.array([np.tan(np.radians(inclinacao[0])), np.tan(np.radians(inclinacao[1])), 1.0])
+    cima /= np.linalg.norm(cima)
+    eixo = np.cross(cima, [0, 0, 1.0])
+    sn = np.linalg.norm(eixo)
+    return Rot.identity() if sn < 1e-12 else Rot.from_rotvec(eixo / sn * np.arcsin(sn))
+
+
+def verdade_para_imu(reg, robo_csv, janela=0.5, inclinacao_base=None):
     rob = ler_robo(robo_csv)
     R, p = pose_imu(rob["q"], rob["R_F_IMU"], rob["P_F_IMU"])
+    Rb = rotacao_base(inclinacao_base)
+    R, p = Rb * R, Rb.apply(p)
     tr = rob["t_host"]
     ti = hora_imu(reg)
     # desfasamento fino: correlação de |ω| numa grelha comum a 200 Hz

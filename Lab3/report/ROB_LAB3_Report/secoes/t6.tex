@@ -3,17 +3,15 @@
 \label{sec:gestos}
 % =============================================================================
 
-Os dois gestos pedidos testam aspetos diferentes. O \textbf{acenar} é
-quase só rotação: testa a estimativa de orientação da Tarefa~5 num movimento
-real. O \textbf{soco} é quase só translação: a aceleração da mão é lida pelo
-acelerómetro como inclinação, e a posição só se obtém integrando duas vezes.
-A pergunta a que esta tarefa responde é a do título do trabalho: até onde se
-consegue estimar uma trajetória só com uma IMU, e o que a limita.
+O \textbf{acenar} é quase só rotação: testa a orientação da Tarefa~5 num
+movimento real. O \textbf{soco} é quase só translação: a aceleração da mão é
+lida pelo acelerómetro como inclinação, e a posição só se obtém integrando
+duas vezes.
 
 \subsection{Da orientação à posição}
 
-Com a orientação $R(t)$ da Tarefa~5, a aceleração do sensor em $\{w\}$
-obtém-se de~\eqref{eq:acc}, e a posição integrando duas vezes:
+Com a orientação $R(t)$ da Tarefa~5, a aceleração em $\{w\}$ obtém-se
+de~\eqref{eq:acc} e integra-se duas vezes:
 \begin{equation}
 \vect a = R\,S_a^{-1}(\med a - \vect b_a) + \vect g, \qquad
 \vect v(t) = \int_0^t \vect a\,d\tau, \qquad
@@ -24,31 +22,30 @@ obtém-se de~\eqref{eq:acc}, e a posição integrando duas vezes:
 \begin{destaque}
 \textbf{Previsão.} Um erro constante $b$ na aceleração dá um erro de posição
 $\tfrac12\,b\,t^2$. Há duas fontes: o desvio residual do acelerómetro, e o
-erro de inclinação $\delta\theta$, que deixa por compensar uma componente $g\sin\delta\theta$ da gravidade.
-Com \ang{1} de erro de inclinação são \SI{0.17}{\meter\per\second\squared},
-ou \SI{77}{\centi\meter} ao fim de \SI{3}{\second}. Por isso os gestos são
-curtos e começam e acabam com o sensor parado.
+erro de inclinação $\delta\theta$, que deixa por compensar
+$g\sin\delta\theta$. Com \ang{1} são \SI{0.17}{\meter\per\second\squared}, ou
+\SI{77}{\centi\meter} ao fim de \SI{3}{\second}.
 \end{destaque}
 
 \paragraph{Correção entre repousos.} Cada gesto começa e acaba em repouso,
-por isso a velocidade verdadeira é zero nos dois extremos. A velocidade
-integrada no fim, $\hat v(T)$, não é nula: esse valor é erro. Com um desvio constante
-esse erro cresce como uma rampa de $0$ a $\hat v(T)$, que se subtrai antes de
-integrar outra vez:
+pelo que a velocidade verdadeira é nula nos dois extremos. A velocidade
+integrada no fim, $\hat v(T)$, é erro; com um desvio constante, cresce como
+uma rampa, que se subtrai antes de integrar de novo:
 \begin{equation}
 v_c(t) = \hat v(t) - \frac{t}{T}\,\hat v(T), \qquad
 p_c(t) = \int_0^t v_c\,\mathrm d\tau .
 \label{eq:repousos}
 \end{equation}
-O erro de um desvio constante é eliminado por completo; permanece o que varia durante o movimento (ruído, inclinação mal estimada). Se houver paragens durante o gesto, aplica-se entre cada par de repousos seguidos. Os repousos são
-detetados só com a IMU.
+O erro de um desvio constante é eliminado; permanece o que varia durante o
+movimento. Havendo paragens durante o gesto, a correção aplica-se entre cada
+par de repousos, que são detetados só com a IMU.
 
 \subsection{Validação com o robô (ensaios F e G)}
 
-Antes dos gestos à mão, o método foi aplicado a movimentos do robô, de que se
-conhece a posição em cada instante: um ``soco'' de \SI{300}{\milli\meter}
-seguido de um quadrado de $150\times\SI{200}{\milli\meter}$ (ensaio G), à
-velocidade normal e a metade, e um ``acenar'' de \SI{10}{\second}.
+O método foi aplicado a movimentos do robô, de posição conhecida: um ``soco''
+de \SI{300}{\milli\meter} seguido de um quadrado de
+$150\times\SI{200}{\milli\meter}$ (ensaio G), à velocidade normal e a metade,
+e um ``acenar'' de \SI{10}{\second}.
 
 \begin{figure}[H]
 \centering
@@ -71,59 +68,62 @@ soco / no fim do ensaio.}
 \rowcolor{tabcab}
  & G, normal (\SI{25}{\second}) & G, meia velocidade (\SI{50}{\second}) & Acenar \\
 \midrule
-Sem calibrar, sem correção & 218 / \num{49700} & 764 / \num{227600} & 1408 / \num{23780} \\
-Calibrado, sem correção & 17 / 2246 & 53 / 8855 & 105 / 1898 \\
-Calibrado, correção entre repousos & \textbf{2,6} / 24 & 6,4 / \textbf{6,3} & 33 / 64 \\
+Sem calibrar, sem correção & 130 / \num{24100} & 404 / \num{90700} & 801 / \num{12250} \\
+Calibrado, sem correção & 8,9 / 644 & 32 / 3184 & 41 / 812 \\
+Calibrado, correção entre repousos & \textbf{3,2} / 24 & 8,1 / \textbf{4,8} & 20 / 35 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \begin{itemize}[itemsep=2pt]
-  \item \textbf{Sem correção, o erro segue a previsão.} A curva sem calibrar
-        acompanha $\tfrac12 b t^2$ com o desvio de \SI{21}{\milli\g} da
-        Tarefa~2, e a calibrada coincide com a previsão para \ang{0.4} de erro
-        de inclinação, o erro residual da fusão. Após a calibração, o que limita
-        a posição é a inclinação, não o desvio.
-  \item \textbf{Com a correção, o soco fica a \SI{2.6}{\centi\meter}} dos
-        \SI{30}{\centi\meter} reais.
-  \item \textbf{A posição só se mantém válida com repousos frequentes.} A meia
-        velocidade, as paragens de \SI{0.5}{\second} nos cantos do quadrado
-        são detetadas (7 repousos) e o quadrado estimado mede $13\times\SI{19}{\centi\meter}$,
-        com \SI{6}{\centi\meter} de erro no fim. À velocidade normal só se
-        detetam 4, e o quadrado deforma-se (\SI{24}{\centi\meter}). No
-        acenar, com \SI{10}{\second} de movimento sem paragens, o erro passa de
-        \SI{30}{\centi\meter} num movimento de \SI{8}{\centi\meter}: a posição de um gesto contínuo não é recuperável.
+  \item \textbf{Sem correção, o erro cresce com $t^2$.} A curva sem calibrar
+        tem a forma de $\tfrac12 b t^2$ com o desvio de \SI{21}{\milli\g} da
+        Tarefa~2. A calibrada fica abaixo da previsão feita com o erro RMS de
+        inclinação (\ang{0.6}), porque esse erro não é constante; equivale a
+        um erro constante de \ang{0.13}. Após a calibração, a posição é
+        limitada pela inclinação, não pelo desvio.
+  \item \textbf{Com a correção, o soco é estimado com
+        \SI{3.2}{\centi\meter} de erro} em \SI{30}{\centi\meter}.
+  \item \textbf{A posição só se mantém válida com repousos frequentes.} A
+        meia velocidade, as paragens de \SI{0.5}{\second} nos cantos do
+        quadrado são detetadas (7 repousos) e o erro final é de
+        \SI{5}{\centi\meter}. À velocidade normal só se detetam 4, e o
+        quadrado deforma-se (\SI{24}{\centi\meter}). No acenar, com
+        \SI{10}{\second} de movimento sem paragens, o erro atinge
+        \SI{35}{\centi\meter} num movimento de \SI{8}{\centi\meter}: a
+        posição de um gesto contínuo não é recuperável.
 \end{itemize}
 
-\subsection{Gestos à mão}
+\subsection{Gestos manuais}
 
-Com o sensor seguro na mão, executou-se lentamente um gesto de acenar e um de soco ao
-longo de uma régua de \SI{30}{\centi\meter}, com os mesmos ângulos e tempos
-dos do robô. Analisa-se uma gravação de cada, pelo que não há medida de
-repetibilidade. A orientação é estimada com o melhor $w$ fixo da Tarefa~5,
-como pede o enunciado, e com o peso dinâmico.
+Com o sensor na mão, executou-se lentamente um gesto de acenar e um de soco
+ao longo de uma régua de \SI{30}{\centi\meter}. Analisa-se uma gravação de
+cada, pelo que não há medida de repetibilidade. A orientação é estimada com o
+melhor $w$ fixo da Tarefa~5 e com o peso dinâmico.
 
 \begin{figure}[H]
 \centering
 \fig{Photos/gestos.png}{\textwidth}
-\caption{Gestos à mão: acenar (esquerda) e soco (direita). Em cima, rotação
+\caption{Gestos manuais: acenar (esquerda) e soco (direita). Em cima, rotação
 desde a partida por cada método (a cinzento, os repousos). Em baixo, distância
 à partida, com e sem correção entre repousos.}
 \label{fig:gestos}
 \end{figure}
 
 \begin{itemize}[itemsep=2pt]
-  \item \textbf{Acenar: a orientação acompanha o gesto.} Veem-se as cinco
-        oscilações, com rotação até \ang{60} desde a partida. O acelerómetro isolado sobrestima a rotação, até \ang{100}, por causa da aceleração da mão. A CI
-        fixa e a dinâmica coincidem.
-  \item \textbf{Soco: a fusão resiste à aceleração.} O acelerómetro isolado indica 20 a \ang{40} de inclinação falsa durante o gesto; a CI fica
-        em cerca de \ang{5}, que corresponde à rotação real da mão.
-  \item \textbf{A trajetória do soco reconhece-se}: \SI{24.5}{\centi\meter}
-        de avanço para os \SI{30}{\centi\meter} da régua
-        ($-\SI{18}{\percent}$), e regresso a \SI{10}{\centi\meter} da partida.
-        Sem correção, terminaria a \SI{3.5}{\meter}. A do acenar não se reconhece: sem repousos intermédios, a posição termina a \SI{50}{\centi\meter} da partida.
+  \item \textbf{Acenar: a orientação acompanha o gesto.} Distinguem-se as
+        cinco oscilações, com rotação até \ang{60} desde a partida. O
+        acelerómetro isolado sobrestima-a, até \ang{100}, por causa da
+        aceleração da mão. A CI fixa e a dinâmica coincidem.
+  \item \textbf{Soco: a fusão resiste à aceleração.} O acelerómetro isolado
+        indica 20 a \ang{40} de inclinação falsa durante o gesto; a CI indica
+        cerca de \ang{7}, que corresponde à rotação real da mão.
+  \item \textbf{A trajetória do soco reconhece-se}: \SI{24}{\centi\meter} de
+        avanço para os \SI{30}{\centi\meter} da régua
+        ($-\SI{19}{\percent}$), e regresso a \SI{11}{\centi\meter} da
+        partida. Sem correção, terminaria a \SI{1.5}{\meter}. A do acenar não
+        se reconhece: sem repousos intermédios, a posição termina a
+        \SI{1}{\meter} da partida.
   \item \textbf{Limitações.} A guinada não tem referência e deriva com o
-        giroscópio. A posição exige começar e acabar em repouso, e repousos a
-        cada 2 a \SI{3}{\second}. Como tudo é pós-processado, um
-        suavizador~\cite{rauch1965} seria a generalização da correção usada.
+        giroscópio. A posição exige repousos a cada 2 a \SI{3}{\second}.
 \end{itemize}

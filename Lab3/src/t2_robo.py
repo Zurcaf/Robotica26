@@ -8,6 +8,9 @@ Cada argumento é o prefixo de um par de ficheiros (data/<prefixo>_imu.csv e
 _robo.csv). Modelos (em g e °/s, no referencial nominal da IMU, R_F_IMU):
 
     acc  = M_a · g_verdade + b_a      g_verdade = gravidade vista pela IMU (parado)
+                                      = R(robô)ᵀ · vertical, com a vertical inclinada
+                                        (2 ângulos) em relação ao z da base: a mesa do
+                                        robô não está nivelada
     giro = M_g · ω_verdade + b_g      ω_verdade = velocidade angular do robô
 
 M_a e M_g são matrizes 3x3 completas: juntam escala, eixos não perpendiculares
@@ -23,6 +26,7 @@ from pathlib import Path
 
 import numpy as np
 from scipy.ndimage import uniform_filter1d
+from scipy.optimize import least_squares
 from scipy.spatial.transform import Rotation as Rot
 
 AQUI = Path(__file__).resolve().parent
@@ -39,7 +43,8 @@ PADRAO = {"cal": ["2026-11-20_112716_poses", "2026-11-20_114952_rotacoes"],
 
 def carregar(prefixo):
     reg = imu_io.ler(DADOS / f"{prefixo}_imu.csv")
-    q, _, info = verdade_para_imu(reg, DADOS / f"{prefixo}_robo.csv")
+    # base nivelada aqui: a inclinação da base é estimada em main()
+    q, _, info = verdade_para_imu(reg, DADOS / f"{prefixo}_robo.csv", inclinacao_base=(0.0, 0.0))
     R = Rot.from_quat(q, scalar_first=True)
     # juntas paradas, no instante de cada amostra da IMU
     rob = ler_robo(DADOS / f"{prefixo}_robo.csv")
@@ -61,9 +66,15 @@ def troços(mask, fs, dur_min=1.5, margem=0.3):
             if b - a - 2 * m >= dur_min * fs]
 
 
-def medias_paradas(s):
+def vertical(inclinacao):
+    """Vertical vista na base do robô, para uma inclinação (x, y) em graus."""
+    v = np.array([np.tan(np.radians(inclinacao[0])), np.tan(np.radians(inclinacao[1])), 1.0])
+    return v / np.linalg.norm(v)
+
+
+def medias_paradas(s, inclinacao=(0.0, 0.0)):
     tr = troços(s["parado"], s["reg"].fs)
-    g = np.array([s["R"][a:b].inv().apply([0, 0, 1.0]).mean(0) for a, b in tr])
+    g = np.array([s["R"][a:b].inv().apply(vertical(inclinacao)).mean(0) for a, b in tr])
     a = np.array([s["reg"].acc[a:b].mean(0) for a, b in tr])
     return g, a, tr
 
@@ -85,8 +96,8 @@ def amostras_giro(s, suave=0.1):
     return gv[ok], gm[ok]
 
 
-def erro_acc(C, s):
-    g, a, _ = medias_paradas(s)
+def erro_acc(C, s, inclinacao=(0.0, 0.0)):
+    g, a, _ = medias_paradas(s, inclinacao)
     ac = C.corrigir_acc(a)
     ac /= np.linalg.norm(ac, axis=1, keepdims=True)
     ang = np.degrees(np.arccos(np.clip(np.sum(ac * g / np.linalg.norm(g, axis=1, keepdims=True), 1), -1, 1)))
@@ -111,19 +122,29 @@ def main():
     sc = [carregar(p) for p in a.cal]
     sv = [carregar(p) for p in a.val]
 
-    # acelerómetro: médias dos troços parados de todas as sessões de calibração
-    G, A = [], []
+    # acelerómetro: médias dos troços parados de todas as sessões de calibração.
+    # A inclinação da base (2 ângulos) é ajustada por fora; para cada valor, M_a e
+    # b_a saem de um ajuste linear.
+    def ajuste_acc(inclinacao):
+        G, A = zip(*[medias_paradas(s, inclinacao)[:2] for s in sc])
+        G, A = np.vstack(G), np.vstack(A)
+        M, b = ajustar_linear(G, A)
+        return M, b, (A - G @ M.T - b).ravel()
+
     for s in sc:
-        g, ac, tr = medias_paradas(s)
-        print(f"{s['nome']}: {len(tr)} troços parados (juntas paradas)")
-        G.append(g), A.append(ac)
-    M_a, b_a = ajustar_linear(np.vstack(G), np.vstack(A))
+        print(f"{s['nome']}: {len(medias_paradas(s)[2])} troços parados (juntas paradas)")
+    r0 = ajuste_acc((0.0, 0.0))[2]
+    inclinacao = [float(v) for v in least_squares(lambda x: ajuste_acc(x)[2], [0.0, 0.0]).x]
+    M_a, b_a, r1 = ajuste_acc(inclinacao)
+    print(f"Inclinação da base do robô: {np.round(inclinacao, 2)}° "
+          f"(resíduo do ajuste {1000 * r0.std():.2f} -> {1000 * r1.std():.2f} mg)")
     # giroscópio: todas as amostras (alisadas) das sessões de calibração
     X, Y = zip(*[amostras_giro(s) for s in sc])
     M_g, b_g = ajustar_linear(np.vstack(X), np.vstack(Y))
 
     C = cal.Calibracao(bias_a=b_a.tolist(), M_a=M_a.tolist(), bias_g=b_g.tolist(), M_g=M_g.tolist(),
-                       notas={"origem": "robô (t2_robo.py)", "calibracao": a.cal, "verificacao": a.val})
+                       notas={"origem": "robô (t2_robo.py)", "calibracao": a.cal, "verificacao": a.val,
+                              "inclinacao_base_graus": inclinacao})
     C.guardar(a.saida)
 
     def resumo(M, nome):
@@ -141,11 +162,13 @@ def main():
     sem = cal.Calibracao()
     for s in sv:
         ang0, mod0 = erro_acc(sem, s)
-        ang1, mod1 = erro_acc(C, s)
+        ang1, mod1 = erro_acc(C, s, inclinacao)
+        angn = erro_acc(C, s)[0]
         e1, e0 = erro_giro(C, s)
         print(f"  {s['nome']}:")
         print(f"    acelerómetro parado, ângulo à gravidade: sem calibrar {np.median(ang0):.2f}° "
               f"(máx {ang0.max():.2f}°), calibrado {np.median(ang1):.2f}° (máx {ang1.max():.2f}°)")
+        print(f"    (o mesmo, supondo a base nivelada: {np.median(angn):.2f}°, máx {angn.max():.2f}°)")
         print(f"    |a| parado: sem calibrar {mod0.min():.3f} a {mod0.max():.3f} g, "
               f"calibrado {mod1.min():.4f} a {mod1.max():.4f} g")
         print(f"    giroscópio em movimento, erro |ω|: sem calibrar {np.median(e0):.2f} °/s, "

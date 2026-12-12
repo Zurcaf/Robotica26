@@ -92,15 +92,10 @@
 Calibrou-se uma IMU (acelerómetro e giroscópio) usando como referência o
 robô Lite~6, com o sensor montado na pinça num suporte impresso, e estimou-se
 a orientação e a trajetória de dois gestos. A calibração, ajustada numa
-sessão e verificada noutra, reduz o erro do acelerómetro parado de \ang{4.6}
-para \ang{0.8}; três métodos independentes concordam a menos de
-\SI{9}{\milli\g}. Contra a inclinação imposta pelo robô, o acelerómetro isolado tem erros até \ang{21} quando há aceleração e o giroscópio deriva
-\ang{1.5} por minuto; a fusão por \emph{Covariance Intersection} tem erro entre
-\num{0.1} e \ang{0.9}, com o melhor peso fixo em $2\cdot10^{-4}$ e um ganho de
-10 a \SI{30}{\percent} com peso dinâmico. A posição por dupla integração
+sessão e verificada noutra, reduz o erro do acelerómetro em repouso de \ang{4.6} para \ang{0.2}, depois de estimada a inclinação da base do robô (\ang{1.2}); três métodos independentes concordam a menos de \SI{8}{\milli\g}. Contra a inclinação imposta pelo robô, o acelerómetro isolado tem erros até \ang{21} quando há aceleração e o giroscópio deriva
+\ang{1.5} por minuto; a fusão por \emph{Covariance Intersection} tem erro entre \num{0.1} e \ang{0.3}, com o melhor peso fixo em $6\cdot10^{-4}$; o peso dinâmico não trouxe um ganho consistente. A posição por dupla integração
 deriva como $\tfrac12 b t^2$, tal como previsto; com correção entre repousos,
-um soco de \SI{30}{\centi\meter} é estimado com \SI{2.6}{\centi\meter} de erro
-no robô; à mão, o mesmo gesto é estimado em \SI{24.5}{\centi\meter}. A orientação de um gesto contínuo
+um soco de \SI{30}{\centi\meter} é estimado com \SI{3.2}{\centi\meter} de erro no robô; à mão, o mesmo gesto é estimado em \SI{24}{\centi\meter}. A orientação de um gesto contínuo
 é bem estimada; a posição só o é com repousos a cada poucos segundos.
 \end{caixaresumo}
 \end{abstract}

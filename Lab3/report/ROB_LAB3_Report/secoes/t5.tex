@@ -3,16 +3,16 @@
 \label{sec:fusao}
 % =============================================================================
 
-As duas estimativas de inclinação têm defeitos complementares: a do
-acelerómetro não deriva mas é ruidosa e deixa de ser válida quando o sensor acelera; a do
-giroscópio é suave e imune à aceleração, mas deriva.
+As duas estimativas têm defeitos complementares: a do acelerómetro não deriva
+mas é ruidosa e deixa de ser válida quando o sensor acelera; a do giroscópio
+é imune à aceleração, mas deriva.
 
 \subsection{Covariance Intersection}
 
 Funde-se a direção da vertical vista pelo sensor, e não os ângulos
-$(\phi;\,\theta)$, para não herdar a singularidade a \ang{90}. Em cada
-amostra há duas estimativas dessa direção: a prevista, que é a anterior
-rodada pelo giroscópio~\eqref{eq:quat}, com variância $P_g$; e a medida pelo
+$(\phi;\,\theta)$, para evitar a singularidade a \ang{90}. Em cada amostra há
+duas estimativas dessa direção: a prevista, que é a anterior rodada pelo
+giroscópio~\eqref{eq:quat}, com variância $P_g$; e a medida pelo
 acelerómetro, $\med a/\lVert\med a\rVert$, com variância $P_a$. A
 \emph{Covariance Intersection}~\cite{julier1997} combina-as com um peso
 $w \in [0,1]$:
@@ -22,69 +22,50 @@ k = w\,\frac{P}{P_a},
 \label{eq:ci}
 \end{equation}
 e a estimativa roda uma fração $k$ do ângulo $\varepsilon$ entre a vertical
-prevista e a medida, em direção à medida. Com $w=1$ usa-se apenas o acelerómetro e com $w=0$ apenas o giroscópio. Ao contrário de um filtro de
-Kalman~\cite{kalman1960}, a CI não assume que os erros das duas estimativas
-são independentes. Aqui isso é relevante: a estimativa fundida de cada
-instante é o ponto de partida da seguinte, e os erros do acelerómetro (desvio
-residual, acelerações que duram várias amostras) estão correlacionados no
-tempo.
+prevista e a medida. Com $w=1$ usa-se apenas o acelerómetro e com $w=0$
+apenas o giroscópio. Ao contrário de um filtro de
+Kalman~\cite{kalman1960}, a CI não assume erros independentes, o que é
+relevante aqui: a estimativa fundida é o ponto de partida da seguinte, e os
+erros do acelerómetro estão correlacionados no tempo.
 
-As variâncias vêm da Tarefa~2. A do giroscópio cresce a cada passo,
+As variâncias vêm da Tarefa~2:
 $P_g = P + N_g^2\,\Delta t + (\delta b\,\Delta t)^2$, com
 $N_g = \SI{0.004}{\degree\per\second\per\rtHz}$ e
-$\delta b = \SI{0.02}{\degree\per\second}$ o desvio residual após a calibração. A do acelerómetro é $P_{a0} = (\ang{0.8})^2$, o ruído do
-inclinómetro com os motores do robô ligados; o da mesa, \ang{0.12}, levaria a fusão a sobrevalorizar o acelerómetro.
+$\delta b = \SI{0.02}{\degree\per\second}$ o desvio residual; e
+$P_{a0} = (\ang{0.8})^2$, o ruído do inclinómetro com os motores do robô
+ligados.
 
 \subsection{Peso fixo e peso dinâmico}
 
 \paragraph{Fixo.} O mesmo $w$ em todo o ensaio, para 26 valores entre
-$10^{-5}$ e 1, mais $w=0$. É o caso pedido no enunciado.
+$10^{-5}$ e 1, mais $w=0$.
 
 \paragraph{Dinâmico.} Mantém-se um $w_0$ fixo, mas a variância do
-acelerómetro aumenta quando há sinais de que ele não está a medir só a
-gravidade (Tabela~\ref{tab:criterios}):
+acelerómetro aumenta quando há indícios de que não mede só a gravidade:
 \begin{equation}
 P_a = P_{a0}\Bigl[1 + \Bigl(\frac{\lVert\med a\rVert - 1\,g}{s_a}\Bigr)^2
  + \Bigl(\frac{\lVert\med\omega\rVert}{s_\omega}\Bigr)^2
  + \Bigl(\frac{\varepsilon}{s_\varepsilon}\Bigr)^2\Bigr],
 \label{eq:dinamico}
 \end{equation}
-o que equivale a um peso que diminui automaticamente nesses instantes. Estudou-se cada critério em separado e os três em conjunto.
+o que equivale a um peso que diminui automaticamente nesses instantes. Os
+três critérios são o módulo da aceleração afastado de $1\,g$
+($s_a = 0{,}01\,g$), a velocidade angular elevada
+($s_\omega = \SI{150}{\degree\per\second}$) e o ângulo $\varepsilon$
+($s_\varepsilon = \ang{2}$). Estudou-se cada um em separado.
 
-\begin{table}[H]
-\centering
-\caption{Sinais de que o acelerómetro não está a medir só a gravidade, e
-limiares escolhidos.}
-\label{tab:criterios}
-\small
-\begin{tabular}{p{0.27\textwidth}p{0.2\textwidth}p{0.3\textwidth}p{0.12\textwidth}}
-\toprule
-\rowcolor{tabcab}
-Critério & Deteta & Limitação & Limiar \\
-\midrule
-$\lVert\med a\rVert$ longe de $1\,g$ & acelerações verticais ou fortes &
-acelerações horizontais pequenas: $0{,}1\,g$ na horizontal resulta em $1{,}005\,g$ & $s_a = 0{,}01\,g$ \\
-$\lVert\med\omega\rVert$ elevada & gestos com rotação & translações sem
-rodar & $s_\omega = \SI{150}{\degree\per\second}$ \\
-Ângulo $\varepsilon$ entre a vertical medida e a prevista & qualquer
-aceleração que desvie a vertical & reage com atraso se o giroscópio já tiver derivado & $s_\varepsilon = \ang{2}$ \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-Para não avaliar o método nos dados em que foi ajustado, o melhor $w$ fixo, os $w_0$ e os
-limiares foram escolhidos na primeira sessão do robô e todos os resultados
-abaixo são da segunda.
+O melhor $w$ fixo, os $w_0$ e os limiares foram escolhidos na primeira sessão
+do robô; todos os resultados seguintes são da segunda.
 
 \subsection{Resultados}
 
 \begin{figure}[H]
 \centering
 \fig{Photos/fusao_tempo.png}{0.8\textwidth}
-\caption{Ensaio D2 no robô (\ang{30} e \ang{60} de arfagem, com oscilações de translação):
-inclinação imposta pelo robô e estimada por cada método; em baixo, o erro de
-inclinação. O acelerómetro oscila $\pm\ang{15}$ nas oscilações, o giroscópio
-deriva, e a fusão tem erro inferior ao de ambos.}
+\caption{Ensaio D2 no robô (\ang{30} e \ang{60} de arfagem, com oscilações de
+translação): inclinação imposta pelo robô e estimada por cada método; em
+baixo, o erro de inclinação. O acelerómetro oscila $\pm\ang{15}$, o
+giroscópio deriva, e a fusão tem erro inferior ao de ambos.}
 \label{fig:fusao}
 \end{figure}
 
@@ -93,8 +74,8 @@ deriva, e a fusão tem erro inferior ao de ambos.}
 \fig{Photos/fusao_w.png}{0.7\textwidth}
 \caption{Em cima, erro de inclinação (RMS) em função do peso fixo $w$, para os
 quatro ensaios, com o mínimo de cada um assinalado. Em baixo, o peso
-equivalente do método dinâmico ao longo do ensaio D2: desce duas ordens de
-grandeza durante as oscilações.}
+equivalente do método dinâmico ao longo do ensaio D2: diminui até duas ordens
+de grandeza durante as oscilações.}
 \label{fig:ciw}
 \end{figure}
 
@@ -109,32 +90,32 @@ graus (segunda sessão).}
 \rowcolor{tabcab}
 Método & D (inclinações) & D2 (oscilação) & D3 (vaivém) & Acenar \\
 \midrule
-Acelerómetro (Tarefa 3) & 1,73 / 12,4 & 3,10 / 16,7 & 3,54 / 20,5 & 2,59 / 14,1 \\
+Acelerómetro (Tarefa 3) & 1,36 / 11,9 & 3,07 / 16,6 & 3,52 / 20,8 & 2,56 / 14,5 \\
 Giroscópio (Tarefa 4)   & 1,55 / 2,8 & 0,84 / 1,5 & 0,66 / 1,2 & 0,67 / 1,6 \\
-CI, $w$ fixo $= 2\cdot10^{-4}$ & \textbf{0,92} / 1,5 & 0,25 / 0,57 & 0,13 / 0,40 & 0,42 / 1,2 \\
-CI, $w$ fixo $= 10^{-2}$ & 1,09 / 2,5 & 0,65 / 2,0 & 1,04 / 3,9 & 0,88 / 2,3 \\
-CI dinâmico, $\lVert\med a\rVert$ & 0,93 / 1,7 & \textbf{0,18} / 0,31 & \textbf{0,11} / 0,34 & \textbf{0,40} / 1,3 \\
-CI dinâmico, $\lVert\med\omega\rVert$ & 0,95 / 1,4 & 0,39 / 0,79 & 0,25 / 0,58 & 0,50 / 1,3 \\
-CI dinâmico, $\varepsilon$ & 0,93 / 1,7 & 0,25 / 0,54 & 0,13 / 0,38 & 0,44 / 1,3 \\
+CI, $w$ fixo $= 6{,}3\cdot10^{-4}$ & 0,25 / 0,55 & \textbf{0,12} / 0,33 & \textbf{0,13} / 0,33 & 0,26 / 0,84 \\
+CI, $w$ fixo $= 2{,}5\cdot10^{-3}$ & \textbf{0,20} / 0,54 & 0,23 / 0,59 & 0,32 / 1,04 & \textbf{0,21} / 0,53 \\
+CI dinâmico, $\lVert\med a\rVert$ & 0,21 / 0,49 & 0,17 / 0,44 & 0,17 / 0,52 & 0,27 / 0,85 \\
+CI dinâmico, $\lVert\med\omega\rVert$ & 0,21 / 0,51 & 0,15 / 0,39 & 0,18 / 0,46 & \textbf{0,21} / 0,65 \\
+CI dinâmico, $\varepsilon$ & 0,22 / 0,51 & 0,13 / 0,34 & 0,15 / 0,37 & 0,30 / 1,00 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \begin{itemize}[itemsep=2pt]
-  \item \textbf{A fusão é melhor do que cada sensor sozinho} em todos os
-        ensaios: 1,6 a 5 vezes menos erro do que o giroscópio e 2 a 27 vezes
-        menos do que o acelerómetro.
-  \item \textbf{O melhor peso fixo é pequeno}, entre $1{,}6\cdot10^{-4}$ e
-        $6\cdot10^{-4}$ conforme o ensaio. A \SI{200}{\hertz}, $w = 2\cdot10^{-4}$
-        corresponde a uma correção do giroscópio pelo acelerómetro com constante de tempo de cerca de \SI{25}{\second}: corrige a deriva, que é lenta,
-        e quase ignora as acelerações, que são rápidas. Com $w = 10^{-2}$ o
-        erro é até 8 vezes maior.
+  \item \textbf{A fusão é melhor do que cada sensor isolado} em todos os
+        ensaios: com $w = 6{,}3\cdot10^{-4}$, o erro é 2,6 a 7 vezes menor do
+        que o do giroscópio e 5 a 27 vezes menor do que o do acelerómetro.
+  \item \textbf{O melhor peso fixo é pequeno.} A \SI{200}{\hertz},
+        $w = 6{,}3\cdot10^{-4}$ corresponde a uma correção do giroscópio pelo
+        acelerómetro com constante de tempo de \SI{8}{\second}: corrige a
+        deriva, que é lenta, e quase ignora as acelerações, que são rápidas.
   \item \textbf{O melhor valor depende do movimento}
-        (Figura~\ref{fig:ciw}): o mínimo do acenar está num peso 2 a 4 vezes
-        maior do que o dos outros ensaios.
-  \item \textbf{O peso dinâmico com $\lVert\med a\rVert$ reduz o erro em 10 a \SI{30}{\percent}} nos ensaios com aceleração (D2 e D3) e é equivalente nos restantes. Ao contrário do esperado, este critério não falhou no vaivém horizontal: com o limiar a $0{,}01\,g$, a pequena variação do módulo é suficiente para reduzir o peso. O critério de $\lVert\med\omega\rVert$
-        é o pior, porque nas translações não há rotação. Os três critérios em conjunto deram o mesmo resultado que $\varepsilon$ isolado.
-  \item \textbf{No ensaio D o erro não desce abaixo de \ang{0.9}}, seja qual
-        for o peso. Este erro residual não tem origem na fusão; a causa não foi identificada
-        (a calibração a ângulos grandes ou a referência são as hipóteses).
+        (Figura~\ref{fig:ciw}): $4\cdot10^{-4}$ no vaivém e
+        $2{,}5\cdot10^{-3}$ nas inclinações lentas. Nenhum valor fixo é o
+        melhor em todos: o segundo reduz o erro no ensaio D e no acenar, mas
+        duplica-o nos ensaios com aceleração.
+  \item \textbf{O peso dinâmico não trouxe um ganho consistente.} Com $w_0 = 10^{-3}$, fica entre os dois pesos fixos nos ensaios D, D2 e D3: aproxima-se do melhor valor nos movimentos lentos sem perder tanto nos que têm aceleração. No acenar, o resultado depende do critério. As diferenças para o melhor peso fixo de cada ensaio são inferiores a \ang{0.1}.
+  \item \textbf{A inclinação da base era o erro dominante.} Com a base
+        suposta nivelada, o erro no ensaio D não descia abaixo de \ang{0.9},
+        qualquer que fosse o peso.
 \end{itemize}

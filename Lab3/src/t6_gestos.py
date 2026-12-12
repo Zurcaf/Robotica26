@@ -43,8 +43,8 @@ from t5_fusao import SIGMA_A_MESA, SIGMA_A_ROBO, fundir  # noqa: E402
 
 G0 = 9.80665
 # da Tarefa 5 (t5_fusao.py, escolhidos na sessão 1 do robô)
-W_FIXO = 1.6e-4
-W_DIN, CRIT_DIN = 3.2e-4, (0.01, math.inf, math.inf)       # dinâmico: só ||a|−1|, limiar 0,01 g
+W_FIXO = 6.3e-4
+W_DIN, CRIT_DIN = 1.0e-3, (0.01, math.inf, math.inf)       # dinâmico: só ||a|−1|, limiar 0,01 g
 ROBO = {"deriva (normal)": "2026-11-20_120335_deriva", "deriva (meia velocidade)": "2026-11-20_120210_deriva",
         "acenar": "2026-11-20_121712_acenar"}
 MAO = {"F1 acenar": "2026-12-02_151026_F1_acenar_4", "F2 soco": "2026-12-02_151258_F2_soco_2"}

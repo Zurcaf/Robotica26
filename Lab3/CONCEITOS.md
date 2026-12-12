@@ -128,13 +128,21 @@ verificada na 2.ª sessão de poses, que não entrou no ajuste:
 
 | | Acelerómetro | Giroscópio |
 |---|---|---|
-| Desvio | (−20,9; 4,0; 1,4) mg | (−0,31; −0,62; −0,31) °/s |
-| Escalas | 1,006 / 1,001 / 0,989 | 0,996 / 0,994 / 0,991 |
-| Rotação da placa na peça | 4,6° | 4,3° |
+| Desvio | (−20,9; 0,3; 4,8) mg | (−0,31; −0,62; −0,31) °/s |
+| Escalas | 1,005 / 0,999 / 0,992 | 0,996 / 0,994 / 0,991 |
+| Rotação da placa na peça | 4,3° | 4,3° |
 
 A rotação da placa sai igual pelos dois sensores, de forma independente.
-Na verificação, o ângulo do acelerómetro à gravidade passa de 4,6° para 0,8°
+Na verificação, o ângulo do acelerómetro à gravidade passa de 4,6° para 0,2°
 e o erro do giroscópio em movimento de 1,5 °/s para 0,23 °/s.
+
+**A base do robô não está nivelada (11/12):** o robô dá a orientação em
+relação à sua base, não à vertical. A calibração ajusta também a inclinação
+da base: 1,2° (1,1° ajustando só com a 2.ª sessão). Com a base suposta
+nivelada, a verificação ficava em 0,8° e a fusão não descia de 0,9° no
+ensaio das inclinações; com a inclinação, a fusão fica em 0,2° a 0,25°. O
+valor fica em `calibracao_robo.json` e `src/robo/verdade.py` aplica-o à
+referência de todas as tarefas.
 
 **Cuidado com a escala do giroscópio:** comparar o giroscópio com uma verdade
 ruidosa (a velocidade angular tirada das juntas por diferenças finitas) puxa a

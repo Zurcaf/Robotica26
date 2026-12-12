@@ -3,87 +3,82 @@
 \label{sec:calib}
 % =============================================================================
 
-Cada ensaio foi desenhado para que o valor verdadeiro seja conhecido; a
-diferença para o valor medido é o erro do sensor.
-
 \subsection{Ruído e desvio do giroscópio (ensaio A)}
 
-Com o sensor parado a velocidade angular é nula, logo a média de cada eixo do
-giroscópio é o desvio $\vect b_g$ e a dispersão em torno dela é o ruído. O
-desvio de Allan~\cite{elsheimy2008} (Figura~\ref{fig:ruido}) compara as médias
-de troços seguidos de duração $\tau$ e separa três regimes. Até
-$\tau\approx\SI{10}{\second}$ a curva desce com declive $-\tfrac12$: é ruído branco, que a média atenua. O valor em $\tau=\SI{1}{\second}$ é a densidade de
-ruído: \num{0.0033} a \SI{0.0048}{\degree\per\second\per\rtHz} no
-giroscópio e \num{0.08} a \SI{0.09}{\milli\g\per\rtHz} no acelerómetro,
-perto dos valores da ficha técnica (\num{0.004} e \num{0.1}). Por amostra, a
-\SI{200}{\hertz}, são \SI{0.046}{\degree\per\second} e cerca de
-\SI{1.1}{\milli\g}. O mínimo, entre \num{0.001} e
-\SI{0.002}{\degree\per\second} para $\tau$ de 10 a \SI{30}{\second}, é a instabilidade do desvio, o limite da precisão com que este pode ser conhecido. Para $\tau$
-maiores a curva volta a subir, porque o próprio desvio varia lentamente. Um desvio medido minutos antes já não é exato; por essa razão, é estimado nos segundos de repouso do início de cada ensaio.
+Em repouso a velocidade angular é nula: a média de cada eixo do giroscópio é
+o desvio $\vect b_g$ e a dispersão é o ruído. O desvio de
+Allan~\cite{elsheimy2008} (Figura~\ref{fig:ruido}) separa três regimes. Até
+$\tau\approx\SI{10}{\second}$ desce com declive $-\tfrac12$: ruído branco,
+com densidade de \num{0.0036} a \SI{0.0042}{\degree\per\second\per\rtHz} no
+giroscópio e \num{0.08} a \SI{0.09}{\milli\g\per\rtHz} no acelerómetro, em
+acordo com a ficha técnica (\num{0.004} e \num{0.1}). O mínimo, \num{0.001} a
+\SI{0.002}{\degree\per\second} para $\tau$ de 10 a \SI{30}{\second}, é a
+instabilidade do desvio. Para $\tau$ maiores a curva sobe, porque o desvio
+varia lentamente; por essa razão, é estimado nos segundos de repouso do
+início de cada ensaio.
 
 \begin{figure}[H]
 \centering
 \fig{Photos/ruido.png}{0.8\textwidth}
 \caption{Desvio de Allan do giroscópio e do acelerómetro, no ensaio A (os
-\SI{11}{\minute} sem toques na mesa). Os picos em $\tau\approx\SI{0.04}{\second}$ correspondem a uma oscilação mecânica a \SI{9.5}{\hertz} (ver texto).}
+\SI{11}{\minute} sem toques na mesa). Os picos em
+$\tau\approx\SI{0.04}{\second}$ correspondem a uma oscilação mecânica a
+\SI{9.5}{\hertz}.}
 \label{fig:ruido}
 \end{figure}
 
-\paragraph{Oscilação mecânica no ensaio A.} O espetro deste registo tem uma
-risca a \SI{9.5}{\hertz}, quase só na velocidade angular em torno de $x$
-(\SI{0.09}{\degree\per\second} RMS, o dobro do ruído branco desse eixo). Não
-é ruído do sensor: a amplitude aumenta com os toques na mesa do início do
-ensaio e decai depois, e a risca não existe noutro registo em repouso do
-mesmo dia nem nos de 20/11 noutra mesa. Trata-se de uma ressonância do apoio
-do sensor; os dados não permitem distinguir se é da mesa ou do próprio
-conjunto. Esta oscilação aumenta o desvio de Allan do eixo $x$ em
-$\tau=\SI{1}{\second}$ (o valor mais alto do intervalo indicado); o patamar
-da densidade espetral, que não é afetado, dá \num{0.0036} a
-\SI{0.0042}{\degree\per\second\per\rtHz} nos três eixos.
+O espetro deste registo tem uma risca a \SI{9.5}{\hertz}, quase só na
+velocidade angular em torno de $x$ (\SI{0.09}{\degree\per\second} RMS). Não é
+ruído do sensor: a amplitude aumenta com os toques na mesa e decai depois, e
+a risca não existe nos outros registos em repouso. É uma ressonância do apoio
+do sensor; os dados não distinguem se é da mesa ou do conjunto. A densidade
+de ruído indicada acima foi lida no patamar do espetro, que não é afetado.
 
-\paragraph{Vibração do robô.} Com o sensor na pinça e o robô parado, os motores corrigem continuamente a posição. O ruído por amostra sobe para 7 a
+\paragraph{Vibração do robô.} Com o sensor na pinça e o robô parado, os
+motores corrigem continuamente a posição e o ruído por amostra sobe para 7 a
 \SI{14}{\milli\g} e \num{0.3} a \SI{0.9}{\degree\per\second}, 4 a 20 vezes o
-da mesa. Pousado na mesa do robô, com ele ligado, o sensor apresenta o mesmo ruído que noutra mesa: a vibração é transmitida pelo braço. Os troços de repouso no robô são adequados para calcular médias, mas o ruído do sensor é caracterizado na mesa.
+da mesa. Pousado na mesa do robô, o sensor tem o ruído de outra mesa
+qualquer: a vibração é transmitida pelo braço.
 
-\paragraph{Filtragem.} O integrado já filtra os dois sensores a cerca de
-\SI{95}{\hertz}, abaixo de metade da taxa de amostragem. Para os parâmetros
-usam-se médias de troços de repouso, o filtro passa-baixo mais forte possível. Para
-a escala do giroscópio, a velocidade medida e a do robô são alisadas pela
-mesma média móvel de \SI{0.1}{\second}: sem esse alisamento, o ruído da referência enviesa a escala estimada por defeito (\num{0.965} em vez de \num{0.99}).
-Na integração das Tarefas 4 a 6 não se filtra: integrar já atenua o ruído, e
-um filtro atrasaria um sensor em relação ao outro.
+\paragraph{Filtragem.} O integrado filtra os dois sensores a cerca de
+\SI{95}{\hertz}. Os parâmetros são estimados com médias de troços de repouso.
+Para a escala do giroscópio, a velocidade medida e a do robô são alisadas
+pela mesma média móvel de \SI{0.1}{\second}; sem esse alisamento, o ruído da
+referência enviesa a escala por defeito (\num{0.965} em vez de \num{0.99}).
+Nas Tarefas 4 a 6 não se filtra: a integração já atenua o ruído.
 
 \subsection{Acelerómetro: desvio e escala (ensaios B e B2)}
 
-Parado, o acelerómetro só sente a gravidade, que é conhecida. Usaram-se três
-métodos.
+Em repouso, o acelerómetro mede só a gravidade, que é conhecida. Usaram-se
+três métodos.
 
 \paragraph{Seis posições.} Com um eixo alinhado com a vertical, para cima e
-depois para baixo, o sensor deveria medir $+g$ e $-g$. Das leituras $m^{+}$ e
-$m^{-}$:
+depois para baixo, das leituras $m^{+}$ e $m^{-}$ obtêm-se
 \begin{equation}
 b = \frac{m^{+} + m^{-}}{2}, \qquad s = \frac{m^{+} - m^{-}}{2g}.
 \end{equation}
 
-\paragraph{Orientações arbitrárias.} Em qualquer orientação parada, o módulo da
-aceleração corrigida tem de ser $g$. Com $N$ orientações bem distribuídas,
-procuram-se os parâmetros que minimizam~\cite{tedaldi2014}
+\paragraph{Orientações arbitrárias.} Em repouso, o módulo da aceleração
+corrigida tem de ser $g$. Com $N$ orientações, minimiza-se~\cite{tedaldi2014}
 \begin{equation}
 \sum_{k=1}^{N}\Bigl(\bigl\lVert S_a^{-1}(\med a_k - \vect b_a)\bigr\rVert - g\Bigr)^2 .
 \end{equation}
-O método não exige alinhar o sensor, mas não fornece a sua orientação de montagem: o módulo é invariante a rotações.
+Não exige alinhar o sensor, mas não fornece a orientação de montagem: o
+módulo é invariante a rotações.
 
-\paragraph{Com o robô.} Nas 17 orientações impostas pelo robô a direção da
-gravidade no sensor é conhecida, e ajusta-se diretamente
-$\med a = M_a\,\hat{\vect g} + \vect b_a$, com $M_a$ uma matriz completa: junta
-a escala e a rotação $R_{ms}$ entre o sensor e a ferramenta. Considera-se o sensor em repouso quando as juntas do robô estão paradas.
+\paragraph{Com o robô.} Nas 17 orientações impostas pelo robô, a direção da
+gravidade no sensor é conhecida, e ajusta-se
+$\med a = M_a\,\hat{\vect g} + \vect b_a$, com $M_a$ uma matriz completa, que
+inclui a escala e a rotação $R_{ms}$. O robô conhece a orientação em relação
+à sua base, não à vertical; a inclinação da base (dois ângulos) é ajustada em
+simultâneo. O repouso é decidido pelas juntas do robô.
 
 \begin{figure}[H]
 \centering
 \fig{Photos/calib_acc.png}{0.7\textwidth}
-\caption{Módulo da aceleração em cada posição parada dos ensaios à mão, antes
-e depois de calibrar (orientações arbitrárias): os pontos passam a situar-se em $1\,g$,
-com resíduo de \SI{0.07}{\milli\g}.}
+\caption{Módulo da aceleração em cada posição de repouso dos ensaios manuais,
+antes e depois de calibrar (orientações arbitrárias): os pontos passam a
+situar-se em $1\,g$, com resíduo de \SI{0.07}{\milli\g}.}
 \label{fig:calibacc}
 \end{figure}
 
@@ -92,8 +87,7 @@ com resíduo de \SI{0.07}{\milli\g}.}
 As juntas 5 e 6 do robô rodam a velocidade conhecida, nos dois sentidos e a
 três velocidades, e as mudanças de orientação do ensaio B2 excitam os três
 eixos. Ajusta-se $\med\omega = M_g\,\vect\omega + \vect b_g$ com todas as
-amostras: o declive de cada reta é a escala e a ordenada na origem o desvio
-(Figura~\ref{fig:calibgyro}).
+amostras (Figura~\ref{fig:calibgyro}).
 
 \begin{figure}[H]
 \centering
@@ -105,18 +99,18 @@ reta ajustada.}
 
 \subsection{Efeito da temperatura (ensaio T)}
 
-No ensaio A o sensor foi ligado frio e aqueceu por efeito do próprio funcionamento, de \num{24.1} para
-\SI{26.1}{\celsius}. O desvio do giroscópio acompanhou a temperatura com
-declives de $+0{,}004$, $-0{,}020$ e
-$+\SI{0.010}{\degree\per\second\per\celsius}$ nos três eixos. Com só
-\SI{2}{\celsius} de variação os declives têm incerteza elevada, mas a ordem de grandeza é suficiente para concluir: \SI{5}{\celsius} mudam o desvio em
-\SI{0.1}{\degree\per\second}, o que, integrado, corresponde a \ang{6} por minuto.
+No ensaio A o sensor aqueceu de \num{24.1} para \SI{26.1}{\celsius}, e o
+desvio do giroscópio acompanhou a temperatura com declives de $+0{,}004$,
+$-0{,}020$ e $+\SI{0.010}{\degree\per\second\per\celsius}$. Com
+\SI{2}{\celsius} de variação a incerteza é elevada, mas a ordem de grandeza
+é suficiente para concluir: \SI{5}{\celsius} alteram o desvio em
+\SI{0.1}{\degree\per\second}, ou \ang{6} por minuto depois de integrado.
 
 \subsection{Resultados}
 
 \begin{table}[H]
 \centering
-\caption{Parâmetros estimados. Os ensaios à mão são de 02/12 e os do robô de
+\caption{Parâmetros estimados. Os ensaios manuais são de 02/12 e os do robô de
 20/11.}
 \label{tab:calib}
 \small
@@ -127,11 +121,11 @@ Parâmetro & Método & $x$ & $y$ & $z$ \\
 \midrule
 $b_a$ [m\emph{g}] & seis posições & $-12{,}8$ & $5{,}9$ & $10{,}2$ \\
                   & orientações arbitrárias & $-19{,}2$ & $1{,}9$ & $8{,}6$ \\
-                  & robô & $-20{,}9$ & $4{,}0$ & $1{,}4$ \\
+                  & robô & $-20{,}9$ & $0{,}3$ & $4{,}8$ \\
 $s_a$ [--]        & seis posições & 0,993 & 0,995 & 0,993 \\
                   & orientações arbitrárias & 1,001 & 1,001 & 0,995 \\
-                  & robô & 1,006 & 1,001 & 0,989 \\
-$b_g$ [\si{\degree\per\second}] & parado (02/12) & $-0{,}19$ & $-0{,}59$ & $-0{,}32$ \\
+                  & robô & 1,005 & 0,999 & 0,992 \\
+$b_g$ [\si{\degree\per\second}] & repouso (02/12) & $-0{,}19$ & $-0{,}59$ & $-0{,}32$ \\
                   & robô (20/11) & $-0{,}31$ & $-0{,}62$ & $-0{,}31$ \\
 $s_g$ [--]        & robô & 0,996 & 0,994 & 0,991 \\
 \bottomrule
@@ -139,18 +133,22 @@ $s_g$ [--]        & robô & 0,996 & 0,994 & 0,991 \\
 \end{table}
 
 \begin{itemize}[itemsep=2pt]
-  \item \textbf{Os três métodos concordam} a menos de \SI{9}{\milli\g} no
-        desvio e de \SI{1.3}{\percent} na escala. As seis posições dão uma
-        escala \SI{0.7}{\percent} abaixo das orientações arbitrárias: o método assume cada eixo alinhado com a vertical, o que não se garante num posicionamento manual.
-  \item \textbf{Verificação noutra sessão.} A calibração do robô foi ajustada
-        numa sessão e aplicada a outra, gravada na mesma manhã: o ângulo
-        entre a aceleração medida e a gravidade passa de \ang{4.6} para
-        \ang{0.8}, e o erro do giroscópio em movimento de \num{1.5} para
-        \SI{0.23}{\degree\per\second}. Ajustando em cada sessão, os parâmetros
-        diferem menos de \SI{1}{\milli\g}, \SI{0.1}{\percent} e \ang{0.2}.
-  \item \textbf{Montagem.} A placa está rodada \ang{4.6} em relação ao
-        suporte, quase só em torno do eixo $z$. O acelerómetro e o
-        giroscópio estimam-na de forma independente (\ang{4.6} e \ang{4.3}).
+  \item \textbf{Os três métodos concordam} a menos de \SI{8}{\milli\g} no
+        desvio e de \SI{1.2}{\percent} na escala. As seis posições dão uma
+        escala \SI{0.7}{\percent} abaixo das orientações arbitrárias, porque
+        o alinhamento manual de cada eixo com a vertical não é exato.
+  \item \textbf{A base do robô está inclinada \ang{1.2}.} Sem este
+        parâmetro, o resíduo do ajuste é de \SI{9.6}{\milli\g}; com ele,
+        \SI{2.9}{\milli\g}. Ajustada em separado nas duas sessões, a
+        inclinação dá \ang{1.2} e \ang{1.1}.
+  \item \textbf{Verificação noutra sessão.} Com a calibração ajustada numa
+        sessão e aplicada à outra, o ângulo entre a aceleração medida e a
+        gravidade passa de \ang{4.6} para \ang{0.2}, e o erro do giroscópio
+        em movimento de \num{1.5} para \SI{0.23}{\degree\per\second}.
+  \item \textbf{Montagem.} A placa está rodada \ang{4.3} em relação ao
+        suporte, quase só em torno de $z$. O acelerómetro e o giroscópio
+        estimam-na de forma independente e coincidem a menos de \ang{0.1}.
   \item \textbf{O desvio do giroscópio mudou} \SI{0.12}{\degree\per\second}
-        no eixo $x$ entre as duas datas: pelo que não pode ser reutilizado de uma sessão para outra.
+        no eixo $x$ entre as duas datas: não pode ser reutilizado de uma
+        sessão para outra.
 \end{itemize}
