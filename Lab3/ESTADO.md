@@ -16,7 +16,7 @@ Legenda: ✅ feito · 🟡 em parte · ❌ por fazer
 | 4 Giroscópio | ✅ robô e mão | ✅ | ✅ | ✅ |
 | 5 Fusão (CI) | ✅ robô | ✅ `t5_fusao.py` | ✅ (recalculados a 11/12) | ✅ (falta a revisão do Henrique) |
 | 6 Gestos | ✅ robô e mão | ✅ `t6_gestos.py` | ✅ (recalculados a 11/12) | ✅ |
-| Vídeos | 🟡 robô sim, mão por confirmar | — | — | ❌ ligações |
+| Vídeos | 🟡 robô sim, mão não | — | — | ❌ ligações |
 
 O relatório compila sem erros, com **13 páginas** e todas as tarefas escritas.
 **Falta para entregar:** vídeos publicados e ligações, contribuição dos
@@ -226,8 +226,10 @@ depois de fechar o relatório** (avisa enquanto houver `\todo`).
   1,8 GB), cada um com o nome do ficheiro de dados do seu ensaio;
   `correspondencia.csv` diz de que `IMG_xxxx` veio cada um. O
   `112128_deriva` foi filmado só em parte (32 de 56 s).
-- ❓ Vídeos dos ensaios à mão de 02/12: não estão nesta pasta; confirmar se
-  foram filmados (o enunciado exige vídeos na Tarefa 2).
+- ❌ **Não há vídeos dos ensaios à mão de 02/12** (confirmado a 14/12). O
+  enunciado pede vídeos na Tarefa 2: os do robô cobrem a calibração (poses e
+  rotações), mas os gestos manuais da Tarefa 6 ficam sem vídeo, a não ser
+  que se repitam a filmar.
 - ❌ Publicar e pôr as ligações em `secoes/videos.tex`.
 
 ## Perguntas ao professor (em aberto)
