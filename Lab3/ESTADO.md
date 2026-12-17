@@ -228,8 +228,9 @@ depois de fechar o relatório** (avisa enquanto houver `\todo`).
   `112128_deriva` foi filmado só em parte (32 de 56 s).
 - ❌ **Não há vídeos dos ensaios à mão de 02/12** (confirmado a 14/12). O
   enunciado pede vídeos na Tarefa 2: os do robô cobrem a calibração (poses e
-  rotações), mas os gestos manuais da Tarefa 6 ficam sem vídeo, a não ser
-  que se repitam a filmar.
+  rotações), mas os gestos manuais da Tarefa 6 ficam sem vídeo. Não
+  vai ser possível repeti-los a filmar (decidido a 16/12); o relatório
+  di-lo na montagem e no comentário.
 - ❌ Publicar e pôr as ligações em `secoes/videos.tex`.
 
 ## Perguntas ao professor (em aberto)
@@ -247,6 +248,5 @@ depois de fechar o relatório** (avisa enquanto houver `\todo`).
 5. Com o relatório fechado: `python preparar_entrega.py`, acrescentar a
    ligação dos vídeos ao `entrega/README.md` e submeter o `gr37_lab3.zip`.
 
-Opcional, se houver tempo: repetir os gestos à mão (há uma gravação de
-cada); 1 min em repouso noutra superfície, para saber de onde vem a risca a
-9,5 Hz.
+Opcional, se houver tempo: 1 min em repouso noutra superfície, para saber de
+onde vem a risca a 9,5 Hz.
