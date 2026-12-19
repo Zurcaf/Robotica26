@@ -6,13 +6,17 @@
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=\textwidth]{fig_mountings.png}
-\caption{The three mountings in the MuJoCo scene, each printing the best block of
-Table~\ref{tab:results} with a vertical nozzle: suspended (left), floor (centre) and
-pedestal (right). The structures that hold the robot are drawn for reference only and
-are not obstacles.}
-\label{fig:mountings}
+\includegraphics[width=\textwidth]{fig_side_view.pdf}
+\caption{Section through axis~1 of each mounting with its best printable block (depth $L$
+shown) and the arm printing the left (grey) and right (black) edge of the top layer.
+(a)~Suspended: the base is above the footprint and the arm descends onto the part.
+(b)~Floor. (c)~Pedestal: the base is beside the part, at its mid-height. (d)~Suspended
+at the pedestal's best height, \HeightPedestal~m: the elbow drops below the top of the part (dotted), so the
+block cannot grow towards the robot. One of the collision-free poses at each edge is
+drawn.}
+\label{fig:side}
 \end{figure*}
+
 
 Fig.~\ref{fig:mountings} shows each mounting printing its best block; this section
 explains why these blocks have the size and position they have.
@@ -109,18 +113,6 @@ is \HeightSuspended~m tall and needs \TableBelowBaseSuspended~m between base and
 the best suspended block beside the robot holds \VolSuspendedOneSide~m$^3$, less than
 the floor.
 
-\begin{figure*}[t]
-\centering
-\includegraphics[width=\textwidth]{fig_side_view.pdf}
-\caption{Section through axis~1 of each mounting with its best printable block (depth $L$
-shown) and the arm printing the left (grey) and right (black) edge of the top layer.
-(a)~Suspended: the base is above the footprint and the arm descends onto the part.
-(b)~Floor. (c)~Pedestal: the base is beside the part, at its mid-height. (d)~Suspended
-at the pedestal's best height, \HeightPedestal~m: the elbow drops below the top of the part (dotted), so the
-block cannot grow towards the robot. One of the collision-free poses at each edge is
-drawn.}
-\label{fig:side}
-\end{figure*}
 
 Fig.~\ref{fig:side} shows the physical reason for the ranking. The pedestal base sits
 beside its best block, at mid-height (table \TableBelowBasePedestal~m below the base,
