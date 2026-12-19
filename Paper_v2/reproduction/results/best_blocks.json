@@ -1,0 +1,573 @@
+{
+ "suspended": {
+  "mounting": "suspended",
+  "domain": "x from -3.4 m",
+  "height_m": 0.6,
+  "block": {
+   "width_m": 2.8,
+   "depth_m": 2.8,
+   "area_m2": 7.84,
+   "volume_m3": 4.704,
+   "start_from_axis_m": -1.4,
+   "top_below_base_m": 2.8,
+   "table_below_base_m": 3.4
+  },
+  "block_mm": [
+   7840000.0,
+   -1400.0,
+   2800.0,
+   2800.0,
+   2800.0
+  ],
+  "layers_bottom_up": [
+   {
+    "depth_mm": 3400.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3300.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3200.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3100.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3000.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 2900.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 2800.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   }
+  ],
+  "within_1pct_of_best_volume": []
+ },
+ "suspended_one_side": {
+  "mounting": "suspended_one_side",
+  "domain": "x from -3.4 m",
+  "height_m": 0.9,
+  "block": {
+   "width_m": 3.2,
+   "depth_m": 1.1,
+   "area_m2": 3.52,
+   "volume_m3": 3.168,
+   "start_from_axis_m": 0.6,
+   "top_below_base_m": 2.2,
+   "table_below_base_m": 3.1
+  },
+  "block_mm": [
+   3520000.0,
+   600.0,
+   1100.0,
+   3200.0,
+   2200.0
+  ],
+  "layers_bottom_up": [
+   {
+    "depth_mm": 3100.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3000.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 2900.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 2800.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 2700.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 2600.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": 2500.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": 2400.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": 2300.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": 2200.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   }
+  ],
+  "within_1pct_of_best_volume": []
+ },
+ "floor": {
+  "mounting": "floor",
+  "domain": "x from 0",
+  "height_m": 0.8,
+  "block": {
+   "width_m": 3.6,
+   "depth_m": 1.3,
+   "area_m2": 4.68,
+   "volume_m3": 3.744,
+   "start_from_axis_m": 0.9,
+   "top_below_base_m": -0.8,
+   "table_below_base_m": 0.0
+  },
+  "block_mm": [
+   4680000.0,
+   900.0,
+   1300.0,
+   3600.0,
+   -800.0
+  ],
+  "layers_bottom_up": [
+   {
+    "depth_mm": 0.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -100.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -200.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -300.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -400.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -500.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -600.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -700.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -800.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   }
+  ],
+  "within_1pct_of_best_volume": [
+   {
+    "height_m": 1.0,
+    "block": {
+     "width_m": 3.4,
+     "depth_m": 1.1,
+     "area_m2": 3.74,
+     "volume_m3": 3.74,
+     "start_from_axis_m": 1.0,
+     "top_below_base_m": -1.0,
+     "table_below_base_m": 0.0
+    }
+   },
+   {
+    "height_m": 1.1,
+    "block": {
+     "width_m": 3.4,
+     "depth_m": 1.0,
+     "area_m2": 3.4,
+     "volume_m3": 3.74,
+     "start_from_axis_m": 1.0,
+     "top_below_base_m": -1.1,
+     "table_below_base_m": 0.0
+    }
+   }
+  ]
+ },
+ "pedestal": {
+  "mounting": "pedestal",
+  "domain": "x from 0",
+  "height_m": 1.5,
+  "block": {
+   "width_m": 3.4,
+   "depth_m": 1.3,
+   "area_m2": 4.42,
+   "volume_m3": 6.63,
+   "start_from_axis_m": 0.8,
+   "top_below_base_m": -0.8,
+   "table_below_base_m": 0.7
+  },
+  "block_mm": [
+   4420000.0,
+   800.0,
+   1300.0,
+   3400.0,
+   -800.0
+  ],
+  "layers_bottom_up": [
+   {
+    "depth_mm": 700.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": 600.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": 500.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": 400.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": 300.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": 200.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": 100.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": 0.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -100.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -200.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -300.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -400.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -500.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -600.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -700.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   },
+   {
+    "depth_mm": -800.0,
+    "config": 2,
+    "elbow_down_covers": true,
+    "elbow_up_covers": false
+   }
+  ],
+  "within_1pct_of_best_volume": []
+ },
+ "control": {
+  "mounting": "control",
+  "domain": "x from -3.4 m",
+  "height_m": 0.6,
+  "block": {
+   "width_m": 2.8,
+   "depth_m": 2.8,
+   "area_m2": 7.84,
+   "volume_m3": 4.704,
+   "start_from_axis_m": -1.4,
+   "top_below_base_m": 2.8,
+   "table_below_base_m": 3.4
+  },
+  "block_mm": [
+   7840000.0,
+   -1400.0,
+   2800.0,
+   2800.0,
+   2800.0
+  ],
+  "layers_bottom_up": [
+   {
+    "depth_mm": 3400.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3300.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3200.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3100.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3000.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 2900.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 2800.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   }
+  ],
+  "within_1pct_of_best_volume": []
+ },
+ "suspended_old_domain": {
+  "mounting": "suspended",
+  "domain": "x from -1.5 m (original study)",
+  "height_m": 0.6,
+  "block": {
+   "width_m": 2.8,
+   "depth_m": 2.8,
+   "area_m2": 7.84,
+   "volume_m3": 4.704,
+   "start_from_axis_m": -1.4,
+   "top_below_base_m": 2.8,
+   "table_below_base_m": 3.4
+  },
+  "block_mm": [
+   7840000.0,
+   -1400.0,
+   2800.0,
+   2800.0,
+   2800.0
+  ],
+  "layers_bottom_up": [
+   {
+    "depth_mm": 3400.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3300.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3200.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3100.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3000.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 2900.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 2800.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   }
+  ],
+  "within_1pct_of_best_volume": []
+ },
+ "control_old_domain": {
+  "mounting": "control",
+  "domain": "x from -1.5 m (original study)",
+  "height_m": 0.6,
+  "block": {
+   "width_m": 2.8,
+   "depth_m": 2.8,
+   "area_m2": 7.84,
+   "volume_m3": 4.704,
+   "start_from_axis_m": -1.4,
+   "top_below_base_m": 2.8,
+   "table_below_base_m": 3.4
+  },
+  "block_mm": [
+   7840000.0,
+   -1400.0,
+   2800.0,
+   2800.0,
+   2800.0
+  ],
+  "layers_bottom_up": [
+   {
+    "depth_mm": 3400.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3300.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3200.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3100.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 3000.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 2900.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   },
+   {
+    "depth_mm": 2800.0,
+    "config": 0,
+    "elbow_down_covers": false,
+    "elbow_up_covers": true
+   }
+  ],
+  "within_1pct_of_best_volume": []
+ }
+}

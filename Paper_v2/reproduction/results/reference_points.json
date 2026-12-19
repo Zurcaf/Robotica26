@@ -1,0 +1,158 @@
+{
+ "control_H500": {
+  "case": "control",
+  "H_mm": 500.0,
+  "a_min_mm": -1500.0,
+  "block_mm": [
+   8400000.0,
+   -1400.0,
+   2800.0,
+   3000.0,
+   2800.0
+  ]
+ },
+ "control_H1000": {
+  "case": "control",
+  "H_mm": 1000.0,
+  "a_min_mm": -1500.0,
+  "block_mm": [
+   3120000.0,
+   400.0,
+   1300.0,
+   2400.0,
+   2300.0
+  ]
+ },
+ "control_H1500": {
+  "case": "control",
+  "H_mm": 1500.0,
+  "a_min_mm": -1500.0,
+  "block_mm": [
+   1680000.0,
+   1800.0,
+   700.0,
+   2400.0,
+   900.0
+  ]
+ },
+ "control_H2000": {
+  "case": "control",
+  "H_mm": 2000.0,
+  "a_min_mm": -1500.0,
+  "block_mm": [
+   1100000.0,
+   1900.0,
+   500.0,
+   2200.0,
+   700.0
+  ]
+ },
+ "control_H2500": {
+  "case": "control",
+  "H_mm": 2500.0,
+  "a_min_mm": -1500.0,
+  "block_mm": [
+   600000.0,
+   1800.0,
+   300.0,
+   2000.0,
+   600.0
+  ]
+ },
+ "control_H3000": {
+  "case": "control",
+  "H_mm": 3000.0,
+  "a_min_mm": -1500.0,
+  "block_mm": null
+ },
+ "control_H3500": {
+  "case": "control",
+  "H_mm": 3500.0,
+  "a_min_mm": -1500.0,
+  "block_mm": null
+ },
+ "suspended_H500": {
+  "case": "suspended",
+  "H_mm": 500.0,
+  "a_min_mm": -1500.0,
+  "block_mm": [
+   8400000.0,
+   -1400.0,
+   2800.0,
+   3000.0,
+   2800.0
+  ]
+ },
+ "suspended_H600": {
+  "case": "suspended",
+  "H_mm": 600.0,
+  "a_min_mm": -1500.0,
+  "block_mm": [
+   7840000.0,
+   -1400.0,
+   2800.0,
+   2800.0,
+   2800.0
+  ]
+ },
+ "suspended_H700": {
+  "case": "suspended",
+  "H_mm": 700.0,
+  "a_min_mm": -1500.0,
+  "block_mm": [
+   6240000.0,
+   -1200.0,
+   2400.0,
+   2600.0,
+   2800.0
+  ]
+ },
+ "suspended_one_side_H500": {
+  "case": "suspended_one_side",
+  "H_mm": 500.0,
+  "a_min_mm": 0.0,
+  "block_mm": [
+   4800000.0,
+   500.0,
+   1500.0,
+   3200.0,
+   2300.0
+  ]
+ },
+ "suspended_one_side_H1000": {
+  "case": "suspended_one_side",
+  "H_mm": 1000.0,
+  "a_min_mm": 0.0,
+  "block_mm": [
+   3120000.0,
+   600.0,
+   1200.0,
+   2600.0,
+   2200.0
+  ]
+ },
+ "pedestal_H1500": {
+  "case": "pedestal",
+  "H_mm": 1500.0,
+  "a_min_mm": null,
+  "block_mm": [
+   4420000.0,
+   800.0,
+   1300.0,
+   3400.0,
+   -800.0
+  ]
+ },
+ "floor_H1000": {
+  "case": "floor",
+  "H_mm": 1000.0,
+  "a_min_mm": null,
+  "block_mm": [
+   3740000.0,
+   1000.0,
+   1100.0,
+   3400.0,
+   -1000.0
+  ]
+ }
+}

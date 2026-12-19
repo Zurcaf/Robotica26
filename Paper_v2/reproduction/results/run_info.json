@@ -1,0 +1,39 @@
+{
+ "study": {
+  "layers": {
+   "ceiling": {
+    "valid_poses": 943344,
+    "layers": 48,
+    "points_per_layer": 3264,
+    "psi_values": 24,
+    "seconds": 4.1
+   },
+   "floor_variant": {
+    "valid_poses": 554916,
+    "layers": 55,
+    "points_per_layer": 1632,
+    "psi_values": 24,
+    "seconds": 2.5
+   },
+   "control": {
+    "valid_poses": 1113468,
+    "layers": 48,
+    "points_per_layer": 3264,
+    "psi_values": 24,
+    "seconds": 4.6
+   }
+  },
+  "search_s": 54.5,
+  "total_s": 66.2
+ },
+ "validation_s": 57.3,
+ "figures_s": 3.8,
+ "total_s": 127.3,
+ "environment": {
+  "python": "3.12.15",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "mujoco": "3.13.0",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ }
+}

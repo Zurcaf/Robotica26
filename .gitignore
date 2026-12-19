@@ -130,3 +130,13 @@ Paper/videos/
 
 # ===== Lab3: zip de entrega (gera-se com preparar_entrega.py) =====
 Lab3/*.zip
+
+# ===== Paper_v2: o que não é público (fica só local) =====
+# PDFs dos artigos (direitos de autor), dados antigos com código privado, plano interno
+Paper_v2/literatura/
+Paper_v2/dados/
+Paper_v2/PLANO.md
+Paper_v2/validation_tmp
+# zip de entrega (gera-se a partir de reproduction/)
+Paper_v2/*.zip
+Paper_v2/reproduction/STATUS.md

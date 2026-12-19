@@ -1,0 +1,7078 @@
+{
+ "kinematics": {
+  "ceiling_variant": {
+   "mujoco_vs_formulas_flange_mm": 2.729076160030173e-12,
+   "mujoco_vs_formulas_nozzle_mm": 2.7284841053187847e-12,
+   "mujoco_vs_formulas_orientation": 1.2212453270876722e-15,
+   "ik_fk_solutions": 2934,
+   "ik_fk_position_error_mm": 2.885048511518453e-12,
+   "ik_fk_direction_error": 1.5364788711670626e-15
+  },
+  "floor_variant": {
+   "mujoco_vs_formulas_flange_mm": 2.7661201467245607e-12,
+   "mujoco_vs_formulas_nozzle_mm": 2.81303142211496e-12,
+   "mujoco_vs_formulas_orientation": 9.992007221626409e-16,
+   "ik_fk_solutions": 4156,
+   "ik_fk_position_error_mm": 2.9317100048109812e-12,
+   "ik_fk_direction_error": 1.6558252778289234e-15
+  }
+ },
+ "collision_recheck": {
+  "suspended": {
+   "height_m": 0.6,
+   "block": {
+    "width_m": 2.8,
+    "depth_m": 2.8,
+    "area_m2": 7.84,
+    "volume_m3": 4.704,
+    "start_from_axis_m": -1.4,
+    "top_below_base_m": 2.8,
+    "table_below_base_m": 3.4
+   },
+   "layers": 7,
+   "poses_checked": 165060,
+   "collisions": 0,
+   "ik_mismatch": 0
+  },
+  "suspended_one_side": {
+   "height_m": 0.9,
+   "block": {
+    "width_m": 3.2,
+    "depth_m": 1.1,
+    "area_m2": 3.52,
+    "volume_m3": 3.168,
+    "start_from_axis_m": 0.6,
+    "top_below_base_m": 2.2,
+    "table_below_base_m": 3.1
+   },
+   "layers": 10,
+   "poses_checked": 79322,
+   "collisions": 0,
+   "ik_mismatch": 0
+  },
+  "floor": {
+   "height_m": 0.8,
+   "block": {
+    "width_m": 3.6,
+    "depth_m": 1.3,
+    "area_m2": 4.68,
+    "volume_m3": 3.744,
+    "start_from_axis_m": 0.9,
+    "top_below_base_m": -0.8,
+    "table_below_base_m": 0.0
+   },
+   "layers": 9,
+   "poses_checked": 63956,
+   "collisions": 0,
+   "ik_mismatch": 0
+  },
+  "pedestal": {
+   "height_m": 1.5,
+   "block": {
+    "width_m": 3.4,
+    "depth_m": 1.3,
+    "area_m2": 4.42,
+    "volume_m3": 6.63,
+    "start_from_axis_m": 0.8,
+    "top_below_base_m": -0.8,
+    "table_below_base_m": 0.7
+   },
+   "layers": 16,
+   "poses_checked": 106721,
+   "collisions": 0,
+   "ik_mismatch": 0
+  },
+  "total_poses_checked": 415059,
+  "total_collisions": 0
+ },
+ "continuity": {
+  "layers": [
+   {
+    "case": "suspended",
+    "depth_mm": 3400.0,
+    "config": 0,
+    "points": 784,
+    "rule_covers": true,
+    "nodes": 88157,
+    "nodes_rule": 12598,
+    "rule_wrist_axis_min_mm": 17.86796564403557,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 0.9948979591836735,
+     "components": 173
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 17
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 5
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.8724489795918368,
+     "components": 446
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 46
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "rule_m200_mod_10": {
+     "coverage": 0.9948979591836735,
+     "components": 101
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.8724489795918368,
+     "components": 374
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 30
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 30
+    },
+    "refined_wrist_axis_min_mm": 17.86796564403557,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 0.9948979591836735,
+     "components": 9
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 0.9948979591836735,
+     "components": 46
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 34
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 34
+    },
+    "refined_m200_mod_10": {
+     "coverage": 0.9948979591836735,
+     "components": 5
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 0.9948979591836735,
+     "components": 38
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 30
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 30
+    }
+   },
+   {
+    "case": "suspended",
+    "depth_mm": 3300.0,
+    "config": 0,
+    "points": 784,
+    "rule_covers": true,
+    "nodes": 92243,
+    "nodes_rule": 13213,
+    "rule_wrist_axis_min_mm": 17.86796564403535,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 185
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 17
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 5
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9132653061224489,
+     "components": 496
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 50
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 113
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9132653061224489,
+     "components": 424
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 34
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 34
+    },
+    "refined_wrist_axis_min_mm": 17.86796564403535,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 5
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 34
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 34
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 34
+    }
+   },
+   {
+    "case": "suspended",
+    "depth_mm": 3200.0,
+    "config": 0,
+    "points": 784,
+    "rule_covers": true,
+    "nodes": 94814,
+    "nodes_rule": 13573,
+    "rule_wrist_axis_min_mm": 17.86796564403597,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 165
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 17
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 5
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9489795918367347,
+     "components": 480
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 50
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 93
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9489795918367347,
+     "components": 408
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 34
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 34
+    },
+    "refined_wrist_axis_min_mm": 17.86796564403597,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 5
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 34
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 34
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 34
+    }
+   },
+   {
+    "case": "suspended",
+    "depth_mm": 3100.0,
+    "config": 0,
+    "points": 784,
+    "rule_covers": true,
+    "nodes": 97021,
+    "nodes_rule": 13888,
+    "rule_wrist_axis_min_mm": 17.867965644035706,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 189
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 17
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 5
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9591836734693877,
+     "components": 508
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 54
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 46
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 101
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9591836734693877,
+     "components": 420
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_wrist_axis_min_mm": 17.867965644035706,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 13
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 54
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 38
+    }
+   },
+   {
+    "case": "suspended",
+    "depth_mm": 3000.0,
+    "config": 0,
+    "points": 784,
+    "rule_covers": true,
+    "nodes": 98086,
+    "nodes_rule": 14019,
+    "rule_wrist_axis_min_mm": 17.867965644035536,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 189
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 17
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 5
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9642857142857143,
+     "components": 516
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 56
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 48
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 101
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9642857142857143,
+     "components": 428
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 40
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 40
+    },
+    "refined_wrist_axis_min_mm": 17.867965644035536,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 21
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 5
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 66
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 46
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 38
+    }
+   },
+   {
+    "case": "suspended",
+    "depth_mm": 2900.0,
+    "config": 0,
+    "points": 784,
+    "rule_covers": true,
+    "nodes": 98592,
+    "nodes_rule": 14052,
+    "rule_wrist_axis_min_mm": 17.867965644035156,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 197
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 17
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 5
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9693877551020408,
+     "components": 534
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 54
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 46
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 109
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9693877551020408,
+     "components": 446
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_wrist_axis_min_mm": 17.867965644035156,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 29
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 5
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 70
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 46
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 38
+    }
+   },
+   {
+    "case": "suspended",
+    "depth_mm": 2800.0,
+    "config": 0,
+    "points": 784,
+    "rule_covers": true,
+    "nodes": 98995,
+    "nodes_rule": 14147,
+    "rule_wrist_axis_min_mm": 53.8516480713443,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 201
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 13
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9846938775510204,
+     "components": 506
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 50
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 117
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9846938775510204,
+     "components": 422
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_wrist_axis_min_mm": 20.30121756498565,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 25
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 66
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 38
+    }
+   },
+   {
+    "case": "floor",
+    "depth_mm": 0.0,
+    "config": 2,
+    "points": 468,
+    "rule_covers": true,
+    "nodes": 50618,
+    "nodes_rule": 7230,
+    "rule_wrist_axis_min_mm": 834.8334555743452,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 0.9978632478632479,
+     "components": 49
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9978632478632479,
+     "components": 102
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 26
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 24
+    },
+    "rule_m200_mod_10": {
+     "coverage": 0.9978632478632479,
+     "components": 49
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9978632478632479,
+     "components": 102
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 26
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 24
+    },
+    "refined_wrist_axis_min_mm": 824.3933879032448,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 24
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 24
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 22
+    }
+   },
+   {
+    "case": "floor",
+    "depth_mm": -100.0,
+    "config": 2,
+    "points": 468,
+    "rule_covers": true,
+    "nodes": 50856,
+    "nodes_rule": 7256,
+    "rule_wrist_axis_min_mm": 821.5229759416347,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 0.9978632478632479,
+     "components": 51
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9978632478632479,
+     "components": 78
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 0.9978632478632479,
+     "components": 51
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9978632478632479,
+     "components": 78
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 818.8068130915639,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "floor",
+    "depth_mm": -200.0,
+    "config": 2,
+    "points": 468,
+    "rule_covers": true,
+    "nodes": 50862,
+    "nodes_rule": 7270,
+    "rule_wrist_axis_min_mm": 792.1976122060868,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 47
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 74
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 47
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 74
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 792.1976122060868,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "floor",
+    "depth_mm": -300.0,
+    "config": 2,
+    "points": 468,
+    "rule_covers": true,
+    "nodes": 50846,
+    "nodes_rule": 7258,
+    "rule_wrist_axis_min_mm": 751.629495527018,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 49
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9978632478632479,
+     "components": 76
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 49
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9978632478632479,
+     "components": 76
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 738.4869161658652,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "floor",
+    "depth_mm": -400.0,
+    "config": 2,
+    "points": 468,
+    "rule_covers": true,
+    "nodes": 50376,
+    "nodes_rule": 7190,
+    "rule_wrist_axis_min_mm": 721.7340230306447,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 47
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9978632478632479,
+     "components": 74
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 47
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9978632478632479,
+     "components": 74
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 721.3270279556464,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "floor",
+    "depth_mm": -500.0,
+    "config": 2,
+    "points": 468,
+    "rule_covers": true,
+    "nodes": 49638,
+    "nodes_rule": 7086,
+    "rule_wrist_axis_min_mm": 721.7340230306445,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 0.9957264957264957,
+     "components": 63
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9957264957264957,
+     "components": 90
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 0.9957264957264957,
+     "components": 63
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9957264957264957,
+     "components": 90
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 721.327027955646,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "floor",
+    "depth_mm": -600.0,
+    "config": 2,
+    "points": 468,
+    "rule_covers": true,
+    "nodes": 49096,
+    "nodes_rule": 7016,
+    "rule_wrist_axis_min_mm": 721.7340230306452,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 0.9957264957264957,
+     "components": 67
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9957264957264957,
+     "components": 96
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 0.9957264957264957,
+     "components": 67
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9957264957264957,
+     "components": 96
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 721.3270279556463,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "floor",
+    "depth_mm": -700.0,
+    "config": 2,
+    "points": 468,
+    "rule_covers": true,
+    "nodes": 48210,
+    "nodes_rule": 6882,
+    "rule_wrist_axis_min_mm": 721.7340230306454,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 0.9914529914529915,
+     "components": 79
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9914529914529915,
+     "components": 108
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 0.9914529914529915,
+     "components": 79
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9914529914529915,
+     "components": 108
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 721.3270279556459,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 0.9957264957264957,
+     "components": 5
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 0.9957264957264957,
+     "components": 22
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "refined_m200_mod_10": {
+     "coverage": 0.9957264957264957,
+     "components": 5
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 0.9957264957264957,
+     "components": 22
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 18
+    }
+   },
+   {
+    "case": "floor",
+    "depth_mm": -800.0,
+    "config": 2,
+    "points": 468,
+    "rule_covers": true,
+    "nodes": 47126,
+    "nodes_rule": 6728,
+    "rule_wrist_axis_min_mm": 727.899427032553,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 0.9786324786324786,
+     "components": 95
+    },
+    "rule_m0_mod_20": {
+     "coverage": 0.9978632478632479,
+     "components": 3
+    },
+    "rule_m0_mod_30": {
+     "coverage": 0.9978632478632479,
+     "components": 3
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9722222222222222,
+     "components": 124
+    },
+    "rule_m0_abs_20": {
+     "coverage": 0.9978632478632479,
+     "components": 20
+    },
+    "rule_m0_abs_30": {
+     "coverage": 0.9978632478632479,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 0.9786324786324786,
+     "components": 95
+    },
+    "rule_m200_mod_20": {
+     "coverage": 0.9978632478632479,
+     "components": 3
+    },
+    "rule_m200_mod_30": {
+     "coverage": 0.9978632478632479,
+     "components": 3
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9722222222222222,
+     "components": 124
+    },
+    "rule_m200_abs_20": {
+     "coverage": 0.9978632478632479,
+     "components": 20
+    },
+    "rule_m200_abs_30": {
+     "coverage": 0.9978632478632479,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 724.2703217840032,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 0.9957264957264957,
+     "components": 5
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 0.9957264957264957,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "refined_m200_mod_10": {
+     "coverage": 0.9957264957264957,
+     "components": 5
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 0.9957264957264957,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 16
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": 700.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 45728,
+    "nodes_rule": 6538,
+    "rule_wrist_axis_min_mm": 776.0918658812507,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.8122171945701357,
+     "components": 147
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 10
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.8122171945701357,
+     "components": 147
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 10
+    },
+    "refined_wrist_axis_min_mm": 773.1147445768514,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 10
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 10
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 10
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 10
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 10
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 10
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": 600.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 46072,
+    "nodes_rule": 6574,
+    "rule_wrist_axis_min_mm": 719.5030955620347,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.8461538461538461,
+     "components": 159
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.8461538461538461,
+     "components": 159
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_wrist_axis_min_mm": 704.8310791073593,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 12
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": 500.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 46028,
+    "nodes_rule": 6564,
+    "rule_wrist_axis_min_mm": 719.5030955620349,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 8
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.8597285067873304,
+     "components": 129
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 8
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.8597285067873304,
+     "components": 129
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "refined_wrist_axis_min_mm": 704.8310791073588,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 12
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": 400.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 46032,
+    "nodes_rule": 6584,
+    "rule_wrist_axis_min_mm": 719.5030955620348,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 17
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 123
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 17
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 123
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "refined_wrist_axis_min_mm": 702.2540407596596,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 12
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 12
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": 300.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 46079,
+    "nodes_rule": 6590,
+    "rule_wrist_axis_min_mm": 719.5030955620355,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9276018099547512,
+     "components": 126
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9276018099547512,
+     "components": 126
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_wrist_axis_min_mm": 702.2540407596592,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 14
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": 200.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 46214,
+    "nodes_rule": 6604,
+    "rule_wrist_axis_min_mm": 776.0918658812519,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 109
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 109
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_wrist_axis_min_mm": 769.2926494888297,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 14
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 14
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": 100.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 46477,
+    "nodes_rule": 6637,
+    "rule_wrist_axis_min_mm": 809.0027560894138,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9886877828054299,
+     "components": 107
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 21
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9886877828054299,
+     "components": 107
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 21
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "refined_wrist_axis_min_mm": 809.0027560894138,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 19
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 19
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 16
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": 0.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 47195,
+    "nodes_rule": 6745,
+    "rule_wrist_axis_min_mm": 834.8334555743452,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 90
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 28
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 90
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 28
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "refined_wrist_axis_min_mm": 823.6835335292116,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": -100.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 47610,
+    "nodes_rule": 6792,
+    "rule_wrist_axis_min_mm": 821.5229759416347,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 19
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 46
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 19
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 46
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 818.8068130915639,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": -200.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 47790,
+    "nodes_rule": 6838,
+    "rule_wrist_axis_min_mm": 792.1976122060868,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 19
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 46
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 19
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 46
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 791.9678419035175,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": -300.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 48084,
+    "nodes_rule": 6870,
+    "rule_wrist_axis_min_mm": 739.3561114813039,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 17
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 44
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 17
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 44
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 738.4575732805279,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": -400.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 48050,
+    "nodes_rule": 6860,
+    "rule_wrist_axis_min_mm": 651.7546065201874,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 13
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 13
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 643.2833242426179,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": -500.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 47384,
+    "nodes_rule": 6764,
+    "rule_wrist_axis_min_mm": 622.0128616033593,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 19
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 46
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 19
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 46
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 621.5053494959566,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": -600.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 47006,
+    "nodes_rule": 6720,
+    "rule_wrist_axis_min_mm": 622.0128616033594,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 25
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 54
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 25
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 54
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 621.5053494959567,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": -700.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 46246,
+    "nodes_rule": 6598,
+    "rule_wrist_axis_min_mm": 627.9093596082291,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 35
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 66
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 35
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 66
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 22
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 623.1174779051671,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    }
+   },
+   {
+    "case": "pedestal",
+    "depth_mm": -800.0,
+    "config": 2,
+    "points": 442,
+    "rule_covers": true,
+    "nodes": 45257,
+    "nodes_rule": 6433,
+    "rule_wrist_axis_min_mm": 627.9093596082294,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 0.9932126696832579,
+     "components": 34
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9932126696832579,
+     "components": 63
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_10": {
+     "coverage": 0.9932126696832579,
+     "components": 34
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9932126696832579,
+     "components": 63
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "refined_wrist_axis_min_mm": 627.0942206908796,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 18
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 18
+    }
+   },
+   {
+    "case": "suspended_one_side",
+    "depth_mm": 3100.0,
+    "config": 2,
+    "points": 352,
+    "rule_covers": true,
+    "nodes": 35832,
+    "nodes_rule": 5114,
+    "rule_wrist_axis_min_mm": 422.9657196511318,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 0.9943181818181818,
+     "components": 61
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 0.9886363636363636,
+     "components": 76
+    },
+    "rule_m0_abs_20": {
+     "coverage": 0.9971590909090909,
+     "components": 4
+    },
+    "rule_m0_abs_30": {
+     "coverage": 0.9971590909090909,
+     "components": 2
+    },
+    "rule_m200_mod_10": {
+     "coverage": 0.9943181818181818,
+     "components": 61
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 0.9886363636363636,
+     "components": 76
+    },
+    "rule_m200_abs_20": {
+     "coverage": 0.9971590909090909,
+     "components": 4
+    },
+    "rule_m200_abs_30": {
+     "coverage": 0.9971590909090909,
+     "components": 2
+    },
+    "refined_wrist_axis_min_mm": 421.93980991057515,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 0.9943181818181818,
+     "components": 3
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 0.9943181818181818,
+     "components": 6
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_10": {
+     "coverage": 0.9943181818181818,
+     "components": 3
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 0.9943181818181818,
+     "components": 6
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    }
+   },
+   {
+    "case": "suspended_one_side",
+    "depth_mm": 3000.0,
+    "config": 2,
+    "points": 352,
+    "rule_covers": true,
+    "nodes": 36062,
+    "nodes_rule": 5160,
+    "rule_wrist_axis_min_mm": 422.9657196511324,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 82
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 100
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 4
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 82
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 100
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 4
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_wrist_axis_min_mm": 421.93980991057373,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    }
+   },
+   {
+    "case": "suspended_one_side",
+    "depth_mm": 2900.0,
+    "config": 2,
+    "points": 352,
+    "rule_covers": true,
+    "nodes": 34610,
+    "nodes_rule": 4948,
+    "rule_wrist_axis_min_mm": 476.3892232740393,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 86
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 90
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 86
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 90
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_wrist_axis_min_mm": 472.55050416237805,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    }
+   },
+   {
+    "case": "suspended_one_side",
+    "depth_mm": 2800.0,
+    "config": 2,
+    "points": 352,
+    "rule_covers": true,
+    "nodes": 32940,
+    "nodes_rule": 4706,
+    "rule_wrist_axis_min_mm": 522.1406713273622,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 72
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 7
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 3
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 74
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 10
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 4
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 72
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 7
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 3
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 74
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 10
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 4
+    },
+    "refined_wrist_axis_min_mm": 519.4989455957505,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 5
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 6
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 5
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 6
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    }
+   },
+   {
+    "case": "suspended_one_side",
+    "depth_mm": 2700.0,
+    "config": 2,
+    "points": 352,
+    "rule_covers": true,
+    "nodes": 31882,
+    "nodes_rule": 4560,
+    "rule_wrist_axis_min_mm": 554.6361290921901,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 8
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 8
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 8
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 42
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 8
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_wrist_axis_min_mm": 554.3570548214537,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    }
+   },
+   {
+    "case": "suspended_one_side",
+    "depth_mm": 2600.0,
+    "config": 2,
+    "points": 352,
+    "rule_covers": true,
+    "nodes": 31430,
+    "nodes_rule": 4492,
+    "rule_wrist_axis_min_mm": 579.0211052518675,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_wrist_axis_min_mm": 578.5611886296223,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    }
+   },
+   {
+    "case": "suspended_one_side",
+    "depth_mm": 2500.0,
+    "config": 2,
+    "points": 352,
+    "rule_covers": true,
+    "nodes": 31742,
+    "nodes_rule": 4532,
+    "rule_wrist_axis_min_mm": 593.8273155170518,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_wrist_axis_min_mm": 593.8273155170518,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    }
+   },
+   {
+    "case": "suspended_one_side",
+    "depth_mm": 2400.0,
+    "config": 2,
+    "points": 352,
+    "rule_covers": true,
+    "nodes": 33080,
+    "nodes_rule": 4730,
+    "rule_wrist_axis_min_mm": 604.1515103695479,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 4
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 4
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 4
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 20
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 4
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_wrist_axis_min_mm": 598.8017796223842,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    }
+   },
+   {
+    "case": "suspended_one_side",
+    "depth_mm": 2300.0,
+    "config": 2,
+    "points": 352,
+    "rule_covers": true,
+    "nodes": 35014,
+    "nodes_rule": 5004,
+    "rule_wrist_axis_min_mm": 598.067474891714,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 26
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 4
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 26
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 38
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 4
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_wrist_axis_min_mm": 596.8466487924961,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    }
+   },
+   {
+    "case": "suspended_one_side",
+    "depth_mm": 2200.0,
+    "config": 2,
+    "points": 352,
+    "rule_covers": true,
+    "nodes": 35300,
+    "nodes_rule": 4520,
+    "rule_wrist_axis_min_mm": 587.5013128400386,
+    "rule_points_without_pose_at_200mm": 0,
+    "rule_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "rule_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 34
+    },
+    "rule_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 6
+    },
+    "rule_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "rule_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 16
+    },
+    "rule_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "rule_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 34
+    },
+    "rule_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 6
+    },
+    "rule_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_wrist_axis_min_mm": 583.810133275515,
+    "refined_points_without_pose_at_200mm": 0,
+    "refined_m0_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m0_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m0_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_mod_10": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_20": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_mod_30": {
+     "coverage": 1.0,
+     "components": 1
+    },
+    "refined_m200_abs_10": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_20": {
+     "coverage": 1.0,
+     "components": 2
+    },
+    "refined_m200_abs_30": {
+     "coverage": 1.0,
+     "components": 2
+    }
+   }
+  ],
+  "summary": {
+   "suspended": {
+    "layers": 7,
+    "rule_covers_all_layers": true,
+    "wrist_axis_min_mm_rule": 17.867965644035156,
+    "wrist_axis_min_mm_refined": 17.867965644035156,
+    "points_without_pose_at_200mm_rule": 0,
+    "points_without_pose_at_200mm_refined": 0,
+    "rule_m0_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "rule_m0_mod_worst_coverage": {
+     "10": 0.9948979591836735,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "rule_m0_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "rule_m0_abs_worst_coverage": {
+     "10": 0.8724489795918368,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "rule_m200_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "rule_m200_mod_worst_coverage": {
+     "10": 0.9948979591836735,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "rule_m200_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "rule_m200_abs_worst_coverage": {
+     "10": 0.8724489795918368,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m0_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "refined_m0_mod_worst_coverage": {
+     "10": 0.9948979591836735,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m0_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "refined_m0_abs_worst_coverage": {
+     "10": 0.9948979591836735,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m200_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "refined_m200_mod_worst_coverage": {
+     "10": 0.9948979591836735,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m200_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "refined_m200_abs_worst_coverage": {
+     "10": 0.9948979591836735,
+     "20": 1.0,
+     "30": 1.0
+    }
+   },
+   "suspended_one_side": {
+    "layers": 10,
+    "rule_covers_all_layers": true,
+    "wrist_axis_min_mm_rule": 422.9657196511318,
+    "wrist_axis_min_mm_refined": 421.93980991057373,
+    "points_without_pose_at_200mm_rule": 0,
+    "points_without_pose_at_200mm_refined": 0,
+    "rule_m0_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "rule_m0_mod_worst_coverage": {
+     "10": 0.9943181818181818,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "rule_m0_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": false,
+     "30": false
+    },
+    "rule_m0_abs_worst_coverage": {
+     "10": 0.9886363636363636,
+     "20": 0.9971590909090909,
+     "30": 0.9971590909090909
+    },
+    "rule_m200_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "rule_m200_mod_worst_coverage": {
+     "10": 0.9943181818181818,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "rule_m200_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": false,
+     "30": false
+    },
+    "rule_m200_abs_worst_coverage": {
+     "10": 0.9886363636363636,
+     "20": 0.9971590909090909,
+     "30": 0.9971590909090909
+    },
+    "refined_m0_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "refined_m0_mod_worst_coverage": {
+     "10": 0.9943181818181818,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m0_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "refined_m0_abs_worst_coverage": {
+     "10": 0.9943181818181818,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m200_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "refined_m200_mod_worst_coverage": {
+     "10": 0.9943181818181818,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m200_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "refined_m200_abs_worst_coverage": {
+     "10": 0.9943181818181818,
+     "20": 1.0,
+     "30": 1.0
+    }
+   },
+   "floor": {
+    "layers": 9,
+    "rule_covers_all_layers": true,
+    "wrist_axis_min_mm_rule": 721.7340230306445,
+    "wrist_axis_min_mm_refined": 721.3270279556459,
+    "points_without_pose_at_200mm_rule": 0,
+    "points_without_pose_at_200mm_refined": 0,
+    "rule_m0_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": false,
+     "30": false
+    },
+    "rule_m0_mod_worst_coverage": {
+     "10": 0.9786324786324786,
+     "20": 0.9978632478632479,
+     "30": 0.9978632478632479
+    },
+    "rule_m0_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": false,
+     "30": false
+    },
+    "rule_m0_abs_worst_coverage": {
+     "10": 0.9722222222222222,
+     "20": 0.9978632478632479,
+     "30": 0.9978632478632479
+    },
+    "rule_m200_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": false,
+     "30": false
+    },
+    "rule_m200_mod_worst_coverage": {
+     "10": 0.9786324786324786,
+     "20": 0.9978632478632479,
+     "30": 0.9978632478632479
+    },
+    "rule_m200_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": false,
+     "30": false
+    },
+    "rule_m200_abs_worst_coverage": {
+     "10": 0.9722222222222222,
+     "20": 0.9978632478632479,
+     "30": 0.9978632478632479
+    },
+    "refined_m0_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "refined_m0_mod_worst_coverage": {
+     "10": 0.9957264957264957,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m0_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "refined_m0_abs_worst_coverage": {
+     "10": 0.9957264957264957,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m200_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "refined_m200_mod_worst_coverage": {
+     "10": 0.9957264957264957,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m200_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "refined_m200_abs_worst_coverage": {
+     "10": 0.9957264957264957,
+     "20": 1.0,
+     "30": 1.0
+    }
+   },
+   "pedestal": {
+    "layers": 16,
+    "rule_covers_all_layers": true,
+    "wrist_axis_min_mm_rule": 622.0128616033593,
+    "wrist_axis_min_mm_refined": 621.5053494959566,
+    "points_without_pose_at_200mm_rule": 0,
+    "points_without_pose_at_200mm_refined": 0,
+    "rule_m0_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "rule_m0_mod_worst_coverage": {
+     "10": 0.9932126696832579,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "rule_m0_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "rule_m0_abs_worst_coverage": {
+     "10": 0.8122171945701357,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "rule_m200_mod_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "rule_m200_mod_worst_coverage": {
+     "10": 0.9932126696832579,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "rule_m200_abs_all_layers_single_component_at": {
+     "10": false,
+     "20": true,
+     "30": true
+    },
+    "rule_m200_abs_worst_coverage": {
+     "10": 0.8122171945701357,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m0_mod_all_layers_single_component_at": {
+     "10": true,
+     "20": true,
+     "30": true
+    },
+    "refined_m0_mod_worst_coverage": {
+     "10": 1.0,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m0_abs_all_layers_single_component_at": {
+     "10": true,
+     "20": true,
+     "30": true
+    },
+    "refined_m0_abs_worst_coverage": {
+     "10": 1.0,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m200_mod_all_layers_single_component_at": {
+     "10": true,
+     "20": true,
+     "30": true
+    },
+    "refined_m200_mod_worst_coverage": {
+     "10": 1.0,
+     "20": 1.0,
+     "30": 1.0
+    },
+    "refined_m200_abs_all_layers_single_component_at": {
+     "10": true,
+     "20": true,
+     "30": true
+    },
+    "refined_m200_abs_worst_coverage": {
+     "10": 1.0,
+     "20": 1.0,
+     "30": 1.0
+    }
+   }
+  }
+ },
+ "a1_wrap": {
+  "block": {
+   "width_m": 2.8,
+   "depth_m": 2.8,
+   "area_m2": 7.84,
+   "volume_m3": 4.704,
+   "start_from_axis_m": -1.4,
+   "top_below_base_m": 2.8,
+   "table_below_base_m": 3.4
+  },
+  "height_m": 0.6,
+  "layers_mm": [
+   3400.0,
+   3100.0,
+   2800.0
+  ],
+  "lines_along_y": 84,
+  "lines_along_y_possible": 84,
+  "lines_along_y_with_unwind": 36,
+  "unwind_x_range_m": [
+   -1.35,
+   -0.25
+  ],
+  "unwind_min_deg": 223.9881401414538,
+  "unwind_max_deg": 339.9572956870525,
+  "lines_along_x": 84,
+  "lines_along_x_possible": 84,
+  "lines_along_x_with_unwind": 0,
+  "lines_along_x_largest_step_deg": 3.6666541415755916,
+  "lines": [
+   {
+    "along": "y",
+    "coord": -1350.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 339.9572956870525,
+    "at": -10.0,
+    "largest_step_other_joints": 179.95729450607462,
+    "A1_total_travel": 445.50917135509303,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -1250.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 338.33873960354,
+    "at": -10.0,
+    "largest_step_other_joints": 178.3470308387342,
+    "A1_total_travel": 444.8308404750471,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -1150.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 336.4303564361933,
+    "at": -10.0,
+    "largest_step_other_joints": 178.5957414811961,
+    "A1_total_travel": 427.1374471324677,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -1050.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 334.14972143013097,
+    "at": -10.0,
+    "largest_step_other_joints": 179.18002646370243,
+    "A1_total_travel": 429.45268787210705,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -950.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 331.3785109194856,
+    "at": -10.0,
+    "largest_step_other_joints": 178.70466098356218,
+    "A1_total_travel": 430.03363482500384,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -850.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 327.9328630898939,
+    "at": -10.0,
+    "largest_step_other_joints": 179.6068118640489,
+    "A1_total_travel": 430.83367724692755,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -750.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 323.52468627366716,
+    "at": -10.0,
+    "largest_step_other_joints": 178.69724073487504,
+    "A1_total_travel": 429.23452547749594,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -650.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 317.68006863163987,
+    "at": -10.0,
+    "largest_step_other_joints": 179.84903341921918,
+    "A1_total_travel": 425.72848425326447,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -550.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 309.5256341991694,
+    "at": -10.0,
+    "largest_step_other_joints": 179.61401842699797,
+    "A1_total_travel": 419.6589959180501,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -450.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 297.26373621674406,
+    "at": -10.0,
+    "largest_step_other_joints": 179.8161975647741,
+    "A1_total_travel": 395.09287667999047,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -350.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 276.2281957614056,
+    "at": -10.0,
+    "largest_step_other_joints": 179.06693713039684,
+    "A1_total_travel": 360.9617171408984,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -250.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 223.9881401414538,
+    "at": -10.0,
+    "largest_step_other_joints": 178.98861409654597,
+    "A1_total_travel": 266.21553775911775,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -150.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 9.786731373111252,
+    "at": 90.0,
+    "largest_step_other_joints": 10.319937913839908,
+    "A1_total_travel": 174.3000404813493,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": -50.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 3.95300296471072,
+    "at": -140.0,
+    "largest_step_other_joints": 4.0876414262748995,
+    "A1_total_travel": 165.76819146344621,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 50.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 2.7001055662982196,
+    "at": 210.0,
+    "largest_step_other_joints": 2.7715236745535776,
+    "A1_total_travel": 156.56513059359327,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 150.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.8949946320298068,
+    "at": 310.0,
+    "largest_step_other_joints": 1.9490645625097613,
+    "A1_total_travel": 149.90501436004456,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 250.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.4720106320624495,
+    "at": 380.0,
+    "largest_step_other_joints": 1.4794251729309735,
+    "A1_total_travel": 141.90708703502142,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 350.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.9911227909805973,
+    "at": -40.0,
+    "largest_step_other_joints": 1.1774393165525794,
+    "A1_total_travel": 133.62415208521708,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 450.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8425242607404186,
+    "at": -10.0,
+    "largest_step_other_joints": 0.9670119731030695,
+    "A1_total_travel": 126.53087035388987,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 550.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7345210342548114,
+    "at": -10.0,
+    "largest_step_other_joints": 0.8729286844629769,
+    "A1_total_travel": 119.96326514478181,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 650.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.1111230962492016,
+    "at": 140.0,
+    "largest_step_other_joints": 1.5071515054645488,
+    "A1_total_travel": 129.06115626098827,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 750.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.9679707762643943,
+    "at": 90.0,
+    "largest_step_other_joints": 1.6486846329603395,
+    "A1_total_travel": 122.62578908673865,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 850.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8321059315523485,
+    "at": -80.0,
+    "largest_step_other_joints": 1.8564463297011002,
+    "A1_total_travel": 117.17883979755288,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 950.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7319574753072686,
+    "at": -90.0,
+    "largest_step_other_joints": 2.069244754935795,
+    "A1_total_travel": 112.20357848491213,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 1050.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6185326530444399,
+    "at": 30.0,
+    "largest_step_other_joints": 2.13552077886321,
+    "A1_total_travel": 106.94953695449192,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 1150.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5161454261510698,
+    "at": 220.0,
+    "largest_step_other_joints": 2.2599090413744136,
+    "A1_total_travel": 101.87428695212333,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 1250.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.48914580635164384,
+    "at": -220.0,
+    "largest_step_other_joints": 2.4569626936785767,
+    "A1_total_travel": 96.6083636283044,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 1350.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6616553932798297,
+    "at": -1110.0,
+    "largest_step_other_joints": 3.1988534404389384,
+    "A1_total_travel": 91.21052988964698,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": -1350.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 339.9572956870525,
+    "at": -10.0,
+    "largest_step_other_joints": 179.9579709412801,
+    "A1_total_travel": 423.17643435211465,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -1250.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 338.33873960354,
+    "at": -10.0,
+    "largest_step_other_joints": 178.39845394045926,
+    "A1_total_travel": 424.8382823700901,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -1150.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 336.4303564361933,
+    "at": -10.0,
+    "largest_step_other_joints": 178.66077802182713,
+    "A1_total_travel": 427.14839744756324,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -1050.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 334.14972143013097,
+    "at": -10.0,
+    "largest_step_other_joints": 179.22962366647494,
+    "A1_total_travel": 429.04075874140597,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -950.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 331.3785109194856,
+    "at": -10.0,
+    "largest_step_other_joints": 178.8054955962594,
+    "A1_total_travel": 430.44767017954086,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -850.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 327.9328630898939,
+    "at": -10.0,
+    "largest_step_other_joints": 179.64563753073665,
+    "A1_total_travel": 431.03032206601665,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -750.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 323.52468627366716,
+    "at": -10.0,
+    "largest_step_other_joints": 178.8480252448379,
+    "A1_total_travel": 428.8557605105109,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -650.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 317.68006863163987,
+    "at": -10.0,
+    "largest_step_other_joints": 179.87125798157325,
+    "A1_total_travel": 423.61959463162634,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -550.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 309.5256341991694,
+    "at": -10.0,
+    "largest_step_other_joints": 179.6780012283549,
+    "A1_total_travel": 414.54648511234626,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -450.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 297.26373621674406,
+    "at": -10.0,
+    "largest_step_other_joints": 179.85194760580703,
+    "A1_total_travel": 394.71952245350326,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -350.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 276.2281957614056,
+    "at": -10.0,
+    "largest_step_other_joints": 179.28519677426243,
+    "A1_total_travel": 360.0785509212804,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -250.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 223.9881401414538,
+    "at": -10.0,
+    "largest_step_other_joints": 179.28131961547587,
+    "A1_total_travel": 266.21553775911775,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -150.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 9.609599334880727,
+    "at": -110.0,
+    "largest_step_other_joints": 10.112482315545819,
+    "A1_total_travel": 173.7637872992841,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": -50.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 4.535762295770041,
+    "at": -150.0,
+    "largest_step_other_joints": 4.6316024162176745,
+    "A1_total_travel": 204.86819760667663,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 50.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 3.147565583207694,
+    "at": -190.0,
+    "largest_step_other_joints": 3.1915341822946175,
+    "A1_total_travel": 174.73187736861172,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 150.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 2.040033173703904,
+    "at": 310.0,
+    "largest_step_other_joints": 2.050765504577896,
+    "A1_total_travel": 153.89447821673104,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 250.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.499988671069076,
+    "at": -190.0,
+    "largest_step_other_joints": 1.5108443086330112,
+    "A1_total_travel": 147.33454921465867,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 350.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.1335740876529314,
+    "at": 160.0,
+    "largest_step_other_joints": 1.2396193229502046,
+    "A1_total_travel": 138.42608154583098,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 450.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8896913935634245,
+    "at": 120.0,
+    "largest_step_other_joints": 1.0636689222912423,
+    "A1_total_travel": 128.69035853269807,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 550.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7478327101675006,
+    "at": -80.0,
+    "largest_step_other_joints": 0.9006378969955904,
+    "A1_total_travel": 120.723405280679,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 650.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6525194665826461,
+    "at": 30.0,
+    "largest_step_other_joints": 0.7645643603935355,
+    "A1_total_travel": 113.90230285376512,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 750.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5846305207051898,
+    "at": -10.0,
+    "largest_step_other_joints": 0.6571676706640801,
+    "A1_total_travel": 108.04625942578136,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 850.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8564248613872678,
+    "at": -130.0,
+    "largest_step_other_joints": 1.5664590906293512,
+    "A1_total_travel": 115.69414892756603,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 950.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.753693858229326,
+    "at": 80.0,
+    "largest_step_other_joints": 1.6955883325761079,
+    "A1_total_travel": 110.05976716521596,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 1050.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6598331607564205,
+    "at": 50.0,
+    "largest_step_other_joints": 1.8105754506978542,
+    "A1_total_travel": 104.81977094018369,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 1150.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5613172656441066,
+    "at": -30.0,
+    "largest_step_other_joints": 1.9115511949875952,
+    "A1_total_travel": 100.2021818967757,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 1250.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.49415203783843253,
+    "at": -40.0,
+    "largest_step_other_joints": 1.988866615411041,
+    "A1_total_travel": 95.54991565445586,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 1350.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.4406603431121141,
+    "at": -230.0,
+    "largest_step_other_joints": 2.046786142649921,
+    "A1_total_travel": 91.81039698375722,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": -1350.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 339.9572956870525,
+    "at": -10.0,
+    "largest_step_other_joints": 179.95879025864159,
+    "A1_total_travel": 423.17643435211465,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -1250.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 338.33873960354,
+    "at": -10.0,
+    "largest_step_other_joints": 178.44540279831654,
+    "A1_total_travel": 425.5387055397539,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -1150.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 336.4303564361933,
+    "at": -10.0,
+    "largest_step_other_joints": 178.71635690565824,
+    "A1_total_travel": 427.78185616502446,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -1050.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 334.14972143013097,
+    "at": -10.0,
+    "largest_step_other_joints": 179.27192119213913,
+    "A1_total_travel": 429.78143653383995,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -950.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 331.3785109194856,
+    "at": -10.0,
+    "largest_step_other_joints": 178.89350227076815,
+    "A1_total_travel": 430.2709389121387,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -850.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 327.9328630898939,
+    "at": -10.0,
+    "largest_step_other_joints": 179.6807861025997,
+    "A1_total_travel": 429.2743195537253,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -750.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 323.52468627366716,
+    "at": -10.0,
+    "largest_step_other_joints": 178.9884928919035,
+    "A1_total_travel": 426.4382675412239,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -650.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 317.68006863163987,
+    "at": -10.0,
+    "largest_step_other_joints": 179.89289513454452,
+    "A1_total_travel": 422.8893976857355,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -550.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 309.5256341991694,
+    "at": -10.0,
+    "largest_step_other_joints": 179.7415816187037,
+    "A1_total_travel": 414.54648511234626,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -450.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 297.26373621674406,
+    "at": -10.0,
+    "largest_step_other_joints": 179.88834749031835,
+    "A1_total_travel": 394.07300734200936,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -350.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 276.2281957614056,
+    "at": -10.0,
+    "largest_step_other_joints": 179.51223393078948,
+    "A1_total_travel": 360.0785509212804,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -250.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 223.9881401414538,
+    "at": -10.0,
+    "largest_step_other_joints": 179.58964221772064,
+    "A1_total_travel": 266.15913451527007,
+    "has_unwind": true
+   },
+   {
+    "along": "y",
+    "coord": -150.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 9.094767280113672,
+    "at": 150.0,
+    "largest_step_other_joints": 9.20993721529345,
+    "A1_total_travel": 173.7637872992841,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": -50.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 5.665531329387534,
+    "at": 270.0,
+    "largest_step_other_joints": 5.704345063130745,
+    "A1_total_travel": 266.479329354794,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 50.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 3.6666541415755773,
+    "at": -210.0,
+    "largest_step_other_joints": 3.6460043959811514,
+    "A1_total_travel": 185.61023596881057,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 150.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 2.161309441950692,
+    "at": 190.0,
+    "largest_step_other_joints": 2.2237866342005645,
+    "A1_total_travel": 154.5721436675359,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 250.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.5709411354478675,
+    "at": 340.0,
+    "largest_step_other_joints": 1.5961383119917514,
+    "A1_total_travel": 148.01932043606035,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 350.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.2320200022105894,
+    "at": -200.0,
+    "largest_step_other_joints": 1.2447624794083367,
+    "A1_total_travel": 140.52453726367003,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 450.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.9988886645628838,
+    "at": -200.0,
+    "largest_step_other_joints": 1.0376448764862687,
+    "A1_total_travel": 133.23119566060197,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 550.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8615403023711679,
+    "at": 190.0,
+    "largest_step_other_joints": 0.8618619162173218,
+    "A1_total_travel": 126.74665141183819,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 650.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6833729572857692,
+    "at": -140.0,
+    "largest_step_other_joints": 0.8065585111473581,
+    "A1_total_travel": 115.96106636383666,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 750.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5893459715898643,
+    "at": 50.0,
+    "largest_step_other_joints": 0.6997002295214543,
+    "A1_total_travel": 108.41351184590675,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 850.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5305013166738206,
+    "at": -10.0,
+    "largest_step_other_joints": 0.6030530326063968,
+    "A1_total_travel": 102.68038349181984,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 950.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7361385059311658,
+    "at": 160.0,
+    "largest_step_other_joints": 1.6010288614029946,
+    "A1_total_travel": 109.66715720532221,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 1050.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6522717150384665,
+    "at": 120.0,
+    "largest_step_other_joints": 1.7048612729828392,
+    "A1_total_travel": 104.5969744773041,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 1150.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5732694920532708,
+    "at": -100.0,
+    "largest_step_other_joints": 1.8187746671862897,
+    "A1_total_travel": 99.72978614794096,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 1250.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.505033934900581,
+    "at": -60.0,
+    "largest_step_other_joints": 1.9280201254195362,
+    "A1_total_travel": 95.22316660148189,
+    "has_unwind": false
+   },
+   {
+    "along": "y",
+    "coord": 1350.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.4473344377893511,
+    "at": -10.0,
+    "largest_step_other_joints": 2.018593716569228,
+    "A1_total_travel": 91.05530867611381,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -1350.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6616553932798439,
+    "at": -1110.0,
+    "largest_step_other_joints": 3.198853440438967,
+    "A1_total_travel": 91.210529889647,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -1250.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.48914580635164384,
+    "at": -220.0,
+    "largest_step_other_joints": 2.4569626936785482,
+    "A1_total_travel": 96.6083636283044,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -1150.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5161454261510556,
+    "at": 220.0,
+    "largest_step_other_joints": 2.259909041374442,
+    "A1_total_travel": 101.87428695212333,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -1050.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6185326530444542,
+    "at": 30.0,
+    "largest_step_other_joints": 2.1355207788632242,
+    "A1_total_travel": 106.94953695449192,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -950.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7319574753072544,
+    "at": -90.0,
+    "largest_step_other_joints": 2.0692447549357667,
+    "A1_total_travel": 112.20357848491216,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -850.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8486808832616504,
+    "at": 20.0,
+    "largest_step_other_joints": 1.8564463297011002,
+    "A1_total_travel": 117.17883979755291,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -750.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.9579811176680408,
+    "at": -120.0,
+    "largest_step_other_joints": 1.6486846329603821,
+    "A1_total_travel": 122.62578908673865,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -650.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.1036648588965505,
+    "at": -160.0,
+    "largest_step_other_joints": 1.5071515054646056,
+    "A1_total_travel": 129.0611562609883,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -550.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7345210342548256,
+    "at": -10.0,
+    "largest_step_other_joints": 0.8729286844629769,
+    "A1_total_travel": 119.96326514478181,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -450.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8425242607404186,
+    "at": -10.0,
+    "largest_step_other_joints": 0.9670119731030695,
+    "A1_total_travel": 126.5308703538899,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -350.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.9911227909805831,
+    "at": 30.0,
+    "largest_step_other_joints": 1.1774393165525794,
+    "A1_total_travel": 133.62415208521708,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -250.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.2133177892515619,
+    "at": -60.0,
+    "largest_step_other_joints": 1.479425172930945,
+    "A1_total_travel": 141.38344760998748,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -150.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.5646516225727822,
+    "at": 70.0,
+    "largest_step_other_joints": 1.9490645625097613,
+    "A1_total_travel": 149.56017762131546,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -50.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 2.7398076353659064,
+    "at": 290.0,
+    "largest_step_other_joints": 2.7715236745535776,
+    "A1_total_travel": 181.74731432240316,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 50.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 2.735966994991884,
+    "at": 190.0,
+    "largest_step_other_joints": 2.7715236745535776,
+    "A1_total_travel": 158.1570562126923,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 150.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.5646516225727396,
+    "at": -80.0,
+    "largest_step_other_joints": 1.9490645625097613,
+    "A1_total_travel": 149.5601776213154,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 250.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.213317789251505,
+    "at": -60.0,
+    "largest_step_other_joints": 1.4794251729309735,
+    "A1_total_travel": 141.3834476099875,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 350.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.9911227909805689,
+    "at": -40.0,
+    "largest_step_other_joints": 1.1774393165525794,
+    "A1_total_travel": 133.62415208521708,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 450.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8425242607404471,
+    "at": -10.0,
+    "largest_step_other_joints": 0.9670119731030695,
+    "A1_total_travel": 126.5308703538899,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 550.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7345210342548398,
+    "at": -10.0,
+    "largest_step_other_joints": 0.8729286844629769,
+    "A1_total_travel": 119.96326514478184,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 650.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.1390384964191753,
+    "at": 230.0,
+    "largest_step_other_joints": 1.5071515054645914,
+    "A1_total_travel": 127.86195296357644,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 750.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.0449961308742104,
+    "at": 250.0,
+    "largest_step_other_joints": 1.648684632960368,
+    "A1_total_travel": 121.59500274818882,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 850.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.9801055511873074,
+    "at": 250.0,
+    "largest_step_other_joints": 1.8564463297011002,
+    "A1_total_travel": 115.70411839080725,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 950.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.9191503438888162,
+    "at": 130.0,
+    "largest_step_other_joints": 2.069244754935781,
+    "A1_total_travel": 109.79220569103506,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 1050.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7344567232880763,
+    "at": -560.0,
+    "largest_step_other_joints": 2.1355207788632242,
+    "A1_total_travel": 104.2414208809409,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 1150.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6658068137605255,
+    "at": -490.0,
+    "largest_step_other_joints": 2.259909041374428,
+    "A1_total_travel": 99.10693232162399,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 1250.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.48914580635164384,
+    "at": -220.0,
+    "largest_step_other_joints": 2.4569626936785767,
+    "A1_total_travel": 96.6083636283044,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 1350.0,
+    "depth_mm": 3400.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6616553932798297,
+    "at": -1110.0,
+    "largest_step_other_joints": 3.198853440438967,
+    "A1_total_travel": 89.53454278083012,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -1350.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.4406603431121283,
+    "at": 220.0,
+    "largest_step_other_joints": 2.046786142649921,
+    "A1_total_travel": 91.81039698375724,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -1250.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.49415203783843253,
+    "at": -40.0,
+    "largest_step_other_joints": 1.988866615411041,
+    "A1_total_travel": 95.5499156544559,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -1150.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5613172656441208,
+    "at": -30.0,
+    "largest_step_other_joints": 1.9115511949876094,
+    "A1_total_travel": 100.2021818967757,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -1050.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6598331607564205,
+    "at": 50.0,
+    "largest_step_other_joints": 1.8105754506978542,
+    "A1_total_travel": 104.8197709401837,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -950.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7536938582293118,
+    "at": 80.0,
+    "largest_step_other_joints": 1.6955883325761079,
+    "A1_total_travel": 110.05976716521599,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -850.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8564248613872678,
+    "at": -130.0,
+    "largest_step_other_joints": 1.5664590906293654,
+    "A1_total_travel": 115.69414892756603,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -750.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5846305207051898,
+    "at": -10.0,
+    "largest_step_other_joints": 0.6571676706640801,
+    "A1_total_travel": 108.04625942578133,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -650.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6525194665826461,
+    "at": 30.0,
+    "largest_step_other_joints": 0.7645643603935355,
+    "A1_total_travel": 113.90230285376512,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -550.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7478327101675006,
+    "at": 70.0,
+    "largest_step_other_joints": 0.9006378969955335,
+    "A1_total_travel": 120.723405280679,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -450.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8896913935634245,
+    "at": 120.0,
+    "largest_step_other_joints": 1.0636689222912992,
+    "A1_total_travel": 128.69035853269813,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -350.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.1335740876529457,
+    "at": -170.0,
+    "largest_step_other_joints": 1.239619322950233,
+    "A1_total_travel": 138.42608154583098,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -250.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.4999886710690618,
+    "at": -190.0,
+    "largest_step_other_joints": 1.5108443086330112,
+    "A1_total_travel": 147.33454921465864,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -150.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 2.040033173703918,
+    "at": 310.0,
+    "largest_step_other_joints": 2.050765504577896,
+    "A1_total_travel": 154.86417281246725,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -50.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 3.1475655832077223,
+    "at": -190.0,
+    "largest_step_other_joints": 3.191534182294646,
+    "A1_total_travel": 167.5316331479417,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 50.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 3.1475655832077223,
+    "at": 180.0,
+    "largest_step_other_joints": 3.191534182294646,
+    "A1_total_travel": 161.5058859351918,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 150.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 2.040033173703904,
+    "at": 310.0,
+    "largest_step_other_joints": 2.0507655045778677,
+    "A1_total_travel": 158.8991018129837,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 250.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.5023624932518942,
+    "at": 290.0,
+    "largest_step_other_joints": 1.510844308633068,
+    "A1_total_travel": 149.07004964843446,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 350.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.133574087652903,
+    "at": -170.0,
+    "largest_step_other_joints": 1.2396193229502046,
+    "A1_total_travel": 138.42608154583098,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 450.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8896913935633961,
+    "at": -130.0,
+    "largest_step_other_joints": 1.0636689222912992,
+    "A1_total_travel": 128.6903585326981,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 550.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7478327101674722,
+    "at": -80.0,
+    "largest_step_other_joints": 0.9006378969955904,
+    "A1_total_travel": 120.72340528067897,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 650.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6525194665826461,
+    "at": -40.0,
+    "largest_step_other_joints": 0.7645643603935355,
+    "A1_total_travel": 113.90230285376512,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 750.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5846305207052183,
+    "at": -10.0,
+    "largest_step_other_joints": 0.6571676706640801,
+    "A1_total_travel": 108.0462594257813,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 850.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8879948620825644,
+    "at": 140.0,
+    "largest_step_other_joints": 1.5664590906293796,
+    "A1_total_travel": 115.11942640653825,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 950.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7424767748796626,
+    "at": -120.0,
+    "largest_step_other_joints": 1.6955883325761079,
+    "A1_total_travel": 110.05976716521596,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 1050.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6505951296361445,
+    "at": -90.0,
+    "largest_step_other_joints": 1.8105754506978542,
+    "A1_total_travel": 104.81977094018373,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 1150.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7685242356544109,
+    "at": 280.0,
+    "largest_step_other_joints": 1.9115511949876094,
+    "A1_total_travel": 98.90095140564247,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 1250.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7203421802469734,
+    "at": 230.0,
+    "largest_step_other_joints": 1.988866615411041,
+    "A1_total_travel": 94.28523067230518,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 1350.0,
+    "depth_mm": 3100.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6836110755135678,
+    "at": 110.0,
+    "largest_step_other_joints": 2.046786142649921,
+    "A1_total_travel": 89.99999999999997,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -1350.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.4473344377893369,
+    "at": 0.0,
+    "largest_step_other_joints": 2.018593716569228,
+    "A1_total_travel": 91.05530867611378,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -1250.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5050339349005668,
+    "at": -60.0,
+    "largest_step_other_joints": 1.9280201254195362,
+    "A1_total_travel": 95.22316660148192,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -1150.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5732694920532566,
+    "at": -100.0,
+    "largest_step_other_joints": 1.8187746671862897,
+    "A1_total_travel": 99.72978614794098,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -1050.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6522717150384807,
+    "at": 120.0,
+    "largest_step_other_joints": 1.7048612729828392,
+    "A1_total_travel": 104.59697447730412,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -950.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7361385059311516,
+    "at": 160.0,
+    "largest_step_other_joints": 1.6010288614029946,
+    "A1_total_travel": 109.66715720532221,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -850.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5305013166738064,
+    "at": -10.0,
+    "largest_step_other_joints": 0.6030530326063968,
+    "A1_total_travel": 102.68038349181984,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -750.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5893459715898643,
+    "at": 50.0,
+    "largest_step_other_joints": 0.6997002295214543,
+    "A1_total_travel": 108.41351184590675,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -650.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6833729572857976,
+    "at": -140.0,
+    "largest_step_other_joints": 0.8065585111473581,
+    "A1_total_travel": 115.96106636383672,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -550.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8615403023711536,
+    "at": 190.0,
+    "largest_step_other_joints": 0.8618619162173218,
+    "A1_total_travel": 126.7466514118382,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -450.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.998888664562898,
+    "at": -200.0,
+    "largest_step_other_joints": 1.0376448764862687,
+    "A1_total_travel": 133.23119566060197,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -350.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.2367947534847588,
+    "at": 380.0,
+    "largest_step_other_joints": 1.2447624794083367,
+    "A1_total_travel": 140.52453726367,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -250.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.58478412676277,
+    "at": 250.0,
+    "largest_step_other_joints": 1.5961383119917514,
+    "A1_total_travel": 152.28561233024485,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -150.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 2.1613094419507064,
+    "at": 190.0,
+    "largest_step_other_joints": 2.2237866342005077,
+    "A1_total_travel": 155.5418382632721,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": -50.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 3.6666541415755916,
+    "at": -210.0,
+    "largest_step_other_joints": 3.5704663937686405,
+    "A1_total_travel": 167.5316331479417,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 50.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 3.6666541415755773,
+    "at": 200.0,
+    "largest_step_other_joints": 3.5704663937686405,
+    "A1_total_travel": 162.3370095613459,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 150.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 2.1613094419507206,
+    "at": 190.0,
+    "largest_step_other_joints": 2.223786634200536,
+    "A1_total_travel": 160.24508305445892,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 250.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.58478412676277,
+    "at": 250.0,
+    "largest_step_other_joints": 1.5961383119916945,
+    "A1_total_travel": 152.28561233024482,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 350.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 1.2320200022106178,
+    "at": -200.0,
+    "largest_step_other_joints": 1.2447624794083367,
+    "A1_total_travel": 140.52453726367003,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 450.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.9988886645629123,
+    "at": -200.0,
+    "largest_step_other_joints": 1.0376448764862403,
+    "A1_total_travel": 133.23119566060194,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 550.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.8615403023711679,
+    "at": -200.0,
+    "largest_step_other_joints": 0.8618619162173218,
+    "A1_total_travel": 126.7466514118382,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 650.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6833729572857692,
+    "at": 130.0,
+    "largest_step_other_joints": 0.8065585111473581,
+    "A1_total_travel": 115.96106636383672,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 750.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5893459715898643,
+    "at": -60.0,
+    "largest_step_other_joints": 0.6997002295214543,
+    "A1_total_travel": 108.41351184590675,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 850.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.5305013166737922,
+    "at": -10.0,
+    "largest_step_other_joints": 0.6030530326063968,
+    "A1_total_travel": 102.68038349181984,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 950.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7361385059311374,
+    "at": 160.0,
+    "largest_step_other_joints": 1.6010288614030088,
+    "A1_total_travel": 109.66715720532221,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 1050.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6522717150384665,
+    "at": -130.0,
+    "largest_step_other_joints": 1.7048612729828392,
+    "A1_total_travel": 104.75574438403399,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 1150.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.6257010096892941,
+    "at": 110.0,
+    "largest_step_other_joints": 1.8187746671862897,
+    "A1_total_travel": 98.95766826749801,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 1250.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.7119898498505677,
+    "at": 310.0,
+    "largest_step_other_joints": 1.9280201254195362,
+    "A1_total_travel": 94.1536957183439,
+    "has_unwind": false
+   },
+   {
+    "along": "x",
+    "coord": 1350.0,
+    "depth_mm": 2800.0,
+    "possible": true,
+    "points": 271,
+    "largest_A1_step": 0.44733443778937954,
+    "at": 0.0,
+    "largest_step_other_joints": 2.018593716569228,
+    "A1_total_travel": 91.05530867611381,
+    "has_unwind": false
+   }
+  ]
+ },
+ "seconds": {
+  "kinematics": 0.3,
+  "collision_recheck": 0.5,
+  "continuity": 43.1,
+  "a1_wrap": 13.1
+ }
+}

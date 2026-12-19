@@ -1,0 +1,474 @@
+{
+ "teto_eixo_T0_H05": {
+  "H": 500.0,
+  "T": 0.0,
+  "chao": false,
+  "a_min": null,
+  "bloco": [
+   8400000.0,
+   -1400.0,
+   2800.0,
+   3000.0,
+   2800.0
+  ],
+  "volume_m3": 4.2,
+  "camadas": [
+   {
+    "prof": 3300.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 3200.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 3100.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 3000.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 2900.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 2800.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   }
+  ]
+ },
+ "teto_eixo_T0_H06": {
+  "H": 600.0,
+  "T": 0.0,
+  "chao": false,
+  "a_min": null,
+  "bloco": [
+   7840000.0,
+   -1400.0,
+   2800.0,
+   2800.0,
+   2800.0
+  ],
+  "volume_m3": 4.704,
+  "camadas": [
+   {
+    "prof": 3400.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 3300.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 3200.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 3100.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 3000.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 2900.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 2800.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   }
+  ]
+ },
+ "teto_eixo_T0_H07": {
+  "H": 700.0,
+  "T": 0.0,
+  "chao": false,
+  "a_min": null,
+  "bloco": [
+   6240000.0,
+   -1200.0,
+   2400.0,
+   2600.0,
+   2800.0
+  ],
+  "volume_m3": 4.368,
+  "camadas": [
+   {
+    "prof": 3500.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 3400.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 3300.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 3200.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 3100.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 3000.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 2900.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 2800.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   }
+  ]
+ },
+ "teto_lado_T0_H05": {
+  "H": 500.0,
+  "T": 0.0,
+  "chao": false,
+  "a_min": 0.0,
+  "bloco": [
+   4800000.0,
+   500.0,
+   1500.0,
+   3200.0,
+   2300.0
+  ],
+  "volume_m3": 2.4,
+  "camadas": [
+   {
+    "prof": 2800.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2700.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2600.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2500.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2400.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2300.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   }
+  ]
+ },
+ "teto_lado_T0_H10": {
+  "H": 1000.0,
+  "T": 0.0,
+  "chao": false,
+  "a_min": 0.0,
+  "bloco": [
+   3120000.0,
+   600.0,
+   1200.0,
+   2600.0,
+   2200.0
+  ],
+  "volume_m3": 3.12,
+  "camadas": [
+   {
+    "prof": 3200.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 3100.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 3000.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2900.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2800.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2700.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2600.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2500.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2400.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2300.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2200.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   }
+  ]
+ },
+ "teto_eixo_T30_H10": {
+  "H": 1000.0,
+  "T": 30.0,
+  "chao": false,
+  "a_min": null,
+  "bloco": [
+   6760000.0,
+   -1300.0,
+   2600.0,
+   2600.0,
+   2500.0
+  ],
+  "volume_m3": 6.76,
+  "camadas": [
+   {
+    "prof": 3500.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 3400.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 3300.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 3200.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 3100.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 3000.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2900.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2800.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2700.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 2600.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   },
+   {
+    "prof": 2500.0,
+    "cobre_S2": false,
+    "cobre_S0": true,
+    "conf_regra": 0
+   }
+  ]
+ },
+ "teto_lado_T30_H10": {
+  "H": 1000.0,
+  "T": 30.0,
+  "chao": false,
+  "a_min": 0.0,
+  "bloco": [
+   5120000.0,
+   200.0,
+   1600.0,
+   3200.0,
+   2100.0
+  ],
+  "volume_m3": 5.12,
+  "camadas": [
+   {
+    "prof": 3100.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 3000.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2900.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2800.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2700.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2600.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2500.0,
+    "cobre_S2": true,
+    "cobre_S0": true,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2400.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2300.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2200.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   },
+   {
+    "prof": 2100.0,
+    "cobre_S2": true,
+    "cobre_S0": false,
+    "conf_regra": 2
+   }
+  ]
+ }
+}
