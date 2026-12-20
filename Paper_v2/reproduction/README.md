@@ -9,6 +9,14 @@ pedestal with the table anywhere below the base (**pedestal**). For each part he
 largest solid rectangular block the robot can print with a vertical nozzle when the already printed part is an
 obstacle ("printable"), and the largest block it merely reaches ("reach only"), then validates the best blocks.
 
+## Relation to the original study
+
+The results were first computed with the authors' research code, which also contains material that cannot be
+shared (manufacturer documents, configuration of the installed robot) and is not included. This package is a clean
+rewrite of the parts the paper uses; "the original study" below means that research code. `validation/reference/`
+holds the values it produced (19 Dec 2026), and the test checks that this package recomputes them exactly
+(173 checks).
+
 ## Install
 
 Python 3.12 (tested with 3.12.15 on macOS arm64). In a fresh virtual environment:
@@ -115,8 +123,9 @@ height at which the suspended printable area is the largest of the three mountin
 - No payload, dynamics, cables, speeds or room; the table height is free per mounting (reported as a requirement).
 - The A2 limit of the ceiling variant is −133° (specification) although the installed robot is set to −140°.
 - The rule is point-wise; continuity is checked separately (necessary condition only).
-- The robot base is placed at an arbitrary world position (1.95, 5.35, 0) m kept from the original scene so that
-  floating-point rounding, and hence every block, is bit-identical to the original study.
+- The robot base sits at the same world position as in the original study's MuJoCo scene, (1.95, 5.35, 0) m. The
+  position changes nothing in the study; it is kept only so that floating-point rounding, and hence every block, is
+  bit-identical to the original study.
 
 ## What is validated
 
@@ -134,4 +143,4 @@ height at which the suspended printable area is the largest of the three mountin
 - A complete deposition path (order of lines, transitions between lines and layers), speeds, accelerations, payload.
 - The real robot cell, the real extruder geometry and the real link shapes.
 - Nozzle orientations other than vertical; part shapes other than a solid box.
-- The figures scripts are maintained separately (`figures/`); the test does not check the figures.
+- The figures: `reproduce.py` regenerates them (`figures/`), but the test does not check them.

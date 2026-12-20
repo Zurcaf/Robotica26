@@ -94,7 +94,5 @@ height $H$ is swept from \LowHeight~m in steps of \GridStep~mm, one layer, until
 block remains; the best block of a mounting is the largest in volume among these
 heights.
 
-Tilting the nozzle freely from point to point was not used, because the cell
-considered keeps the nozzle orientation fixed relative to the layer while printing; with the
-modelled tip, the extruder cylinder would touch the layer beyond a tilt of
-$\arctan(60/75)=\SI{38.7}{\degree}$.
+The cell keeps the nozzle orientation fixed relative to the layer; with the modelled
+tip, a tilt beyond $\arctan(60/75)=\SI{38.7}{\degree}$ would make the extruder touch the layer.
